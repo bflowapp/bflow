@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "3pm-focus-crash-hydration-eye-strain",
+    "title": "Why Your Focus Crashes at 3 PM: The Physiology of Hydration, Eye Strain, and Ultradian Sprints",
+    "category": "brain-state-science",
+    "publishedAt": "2026-12-01",
+    "readMinutes": 7,
+    "featured": true,
+    "visualBg": "linear-gradient(135deg, #062320 0%, #0d9488 100%)",
+    "visualLabel": "FEATURED PHYSIOLOGY STUDY",
+    "excerpt": "Most knowledge workers blame afternoon brain fog on weak discipline. Neuroscience points to three reversible physical bottlenecks: mild 2% dehydration, ciliary eye muscle lockup, and unpaced ultradian depletion.",
+    "tldr": [
+      "Afternoon brain fog is physiological, not a willpower flaw: chaining 4+ hours of uninterrupted screen work depletes prefrontal energy and plasma hydration.",
+      "Losing just 1.5–2% of body water impairs working memory and executive attention long before your brain registers conscious thirst.",
+      "Pairing 25- or 50-minute focus sprints with a 20-second distant gaze and a 250 ml sip of water keeps Block #5 nearly as sharp as Block #1."
+    ],
+    "sections": [
+      {
+        "id": "myth-of-willpower",
+        "heading": "1. The Myth of Afternoon Willpower",
+        "paragraphs": [
+          "Every weekday around 2:45 PM, millions of developers, designers, and students hit an invisible cognitive wall. Code reviews require three re-reads, lecture slides blur together, and opening another browser tab feels strangely exhausting. The default cultural response is another espresso and a stricter timer.",
+          "Yet human cognitive output is governed by tissue-level biology. Your prefrontal cortex—the seat of working memory, logical synthesis, and impulse control—is one of the most metabolically expensive regions in the body. When you ignore hydration, ocular mechanics, and recovery intervals all morning, your nervous system downregulates focus as a protective brake."
+        ]
+      },
+      {
+        "id": "dehydration-working-memory",
+        "heading": "2. Mild 2% Dehydration Quietly Slows Executive Function",
+        "paragraphs": [
+          "Controlled human hydration studies consistently show that a body-water drop of just 1.5% to 2% measurably degrades short-term memory, visual vigilance, and subjective mood. Crucially, the human thirst reflex lags behind cellular dehydration—especially during high-dopamine screen absorption.",
+          "Sitting in air-conditioned rooms while drinking diuretic coffee compounds fluid loss. By early afternoon, reduced plasma volume forces slightly higher cardiovascular effort and increases perceived task difficulty—making ordinary tasks feel twice as heavy."
+        ],
+        "spotlight": {
+          "label": "Physiological Mechanism",
+          "text": "Even mild hypohydration elevates perceived mental effort scores and tension headaches while reducing sustained attention accuracy by 12–18% in prolonged cognitive testing."
+        }
+      },
+      {
+        "id": "ciliary-muscle-lockup",
+        "heading": "3. Ciliary Eye Muscle Spasm & Neural Fatigue",
+        "paragraphs": [
+          "Your visual system evolved for scanning wide outdoor horizons, not locking onto a 16-inch MacBook display 50 centimeters from your face. Focusing up close requires the ring-shaped ciliary muscle inside each eye to stay contracted continuously.",
+          "Holding that contraction for hours without a distant reset is the ocular equivalent of holding a dumbbell at half-curl all morning. As ciliary strain mounts, trigeminal nerve feedback signals fatigue directly to your brainstem, amplifying drowsiness and forehead tension."
+        ],
+        "comparisonTable": {
+          "headers": ["Dimension", "Rigid Grind Timers", "Bio-Synced Focus Sprints"],
+          "rows": [
+            ["Sprint Cadence", "Fixed 60–90m regardless of fatigue", "15m Gentle / 25m Standard / 50m Deep Flow"],
+            ["Break Behavior", "Scrolling phone (more near-field strain)", "Guided 20-second horizon gaze + shoulder release"],
+            ["Hydration Cue", "Forgotten until 4 PM headache", "1-tap 250 ml glass logged between blocks"],
+            ["3 PM Cognitive State", "Brain fog & caffeine crash", "Steady working memory & calm evening energy"]
+          ]
+        }
+      },
+      {
+        "id": "bio-sync-protocol",
+        "heading": "4. The 60-Second Bio-Sync Protocol Between Sprints",
+        "paragraphs": [
+          "You do not need a 45-minute afternoon nap to prevent the 3 PM crash. You need tiny, frictionless micro-recoveries BEFORE depletion accumulates:",
+          "First, cap continuous near-field focus at 25 or 50 minutes. Second, the moment the bell chimes, look out a window at an object at least 20 feet away for 20 full seconds so your ciliary muscles completely slacken. Third, drink half to one glass of water (150–250 ml) before starting the next block. Finally, if post-lunch lethargy still hits, step down to a single 15-minute Gentle Block on a low-friction task to restart momentum cleanly."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "BFLOW ON MACOS",
+      "title": "Put the 60-Second Bio-Sync Protocol on Autopilot",
+      "description": "Bflow pairs calm 15/25/50m Pomodoro blocks with a 1-tap 8-glass hydration tray, a guided 20-20-20 horizon rest overlay, and Menu Bar controls—100% private on your Mac.",
+      "pills": ["8-Glass Hydration Tray", "20s Guided Eye Rest", "15m Gentle Mode"]
+    },
+    "faqs": [
+      {
+        "q": "Why do I still get afternoon brain fog even when I sleep 8 hours?",
+        "a": "Sleep restores baseline adenosine overnight, but daytime focus still depends on daytime hydration, ocular muscle relief, and post-lunch glucose stability. Four hours of unpaused screen lock without water or distant-gaze breaks triggers acute daytime fatigue even after great sleep."
+      },
+      {
+        "q": "Does coffee count toward preventing dehydration brain fog?",
+        "a": "Moderate coffee contributes some fluid, but relying on afternoon caffeine masks adenosine fatigue without relaxing strained eye muscles or fully replenishing plain water intake—and late caffeine fragments that night's deep sleep."
+      },
+      {
+        "q": "What if an alarm interrupts me right when I hit deep coding flow?",
+        "a": "Enable Flow Mode in Bflow: when the timer reaches 00:00, it quietly counts overtime without breaking your train of thought, then triggers your eye and water reset the moment you pause."
+      }
+    ]
+  },
+  {
+    "slug": "ultradian-rhythms-golden-focus-windows",
+    "title": "Mapping Your Golden Focus Windows: How 90-Minute Ultradian Cycles Beat 8-Hour Grind Culture",
+    "category": "brain-state-science",
+    "publishedAt": "2026-11-29",
+    "readMinutes": 6,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #0a3631 0%, #14b8a6 100%)",
+    "visualLabel": "CHRONOBIOLOGY & PEAK HOURS",
+    "excerpt": "You only have 3 to 4 hours of true peak analytical bandwidth per day. Learn how to identify your personal Golden Focus Windows and align your hardest work with your biology.",
+    "tldr": [
+      "Alongside your 24-hour circadian clock, your brain runs 90-to-110-minute ultradian alertness waves followed by 15–20 minutes of biological recovery.",
+      "Scheduling deep analytical work during your trough hours wastes twice as much time as matching it to your peak 2-hour morning or evening window.",
+      "Tracking mood and energy after focus blocks for just 7 days reveals your personal Golden Focus Windows with remarkable clarity."
+    ],
+    "sections": [
+      {
+        "id": "ultradian-waves",
+        "heading": "1. Beyond Circadian: The 90-Minute Ultradian Wave",
+        "paragraphs": [
+          "Sleep researcher Nathaniel Kleitman discovered the Basic Rest-Activity Cycle (BRAC): the same 90-minute oscillation that moves you through REM and deep sleep at night continues operating while you are awake.",
+          "During the upward 75–90 minutes of an ultradian wave, norepinephrine and acetylcholine support sharp analytical focus. During the 15–20 minute trough, your brain consolidates neural connections and clears metabolic byproducts."
+        ]
+      },
+      {
+        "id": "three-chronotype-windows",
+        "heading": "2. Finding Your Two Daily Peak Windows",
+        "paragraphs": [
+          "Most people experience two primary cognitive peaks per day: a steep analytical peak roughly 90 minutes to 4 hours after waking, and a secondary associative or creative peak in late afternoon or early evening after the post-lunch dip.",
+          "Instead of treating 9:00 AM to 5:00 PM as eight identical hours, protect your primary peak exclusively for your 1–3 Deep Focus tasks—and move email, formatting, and admin into your afternoon Light Tasks bucket."
+        ],
+        "spotlight": {
+          "label": "Empirical Insight",
+          "text": "Studies of elite violinists, chess players, and software engineers repeatedly find deliberate deep practice clusters into 2–3 daily blocks totaling 3.5 to 4.5 hours—never 8 continuous hours."
+        }
+      },
+      {
+        "id": "seven-day-calibration",
+        "heading": "3. The 7-Day Golden Window Calibration",
+        "paragraphs": [
+          "Guessing your chronotype is far less accurate than observing your own session data. For one week, take two seconds at the end of each Pomodoro sprint to rate your mental mood and body battery from 1 to 5.",
+          "By Day 7, clear patterns emerge: you may discover that your 9:30–11:30 AM sprints average 4.6/5 energy with zero interruptions, while 1:30 PM sprints drop to 2.4/5. Once visible, redesigning your calendar around those Golden Windows feels effortless."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "PERSONAL RHYTHM INSIGHTS",
+      "title": "See Your Golden Focus Windows Automatically",
+      "description": "Bflow's 2-second post-session check-in maps your real completion rate and body battery locally in SQLite—highlighting your exact peak focus hours without confusing spreadsheets.",
+      "pills": ["Golden Focus Windows", "2s Session Check-In", "100% Local SQLite"]
+    },
+    "faqs": [
+      {
+        "q": "How should I structure Pomodoros inside a 90-minute ultradian cycle?",
+        "a": "Two 50/10 blocks or three 25/5 blocks followed by a true 15–20 minute physical reset (water, horizon gaze, short walk) align naturally with your brain's ultradian rhythm."
+      },
+      {
+        "q": "What if meetings sit right inside my morning Golden Focus Window?",
+        "a": "Even blocking two mornings per week as 'No-Meeting Deep Focus' or using Smart Plan to claim the first 50-minute gap before standup yields dramatic output gains."
+      },
+      {
+        "q": "Do Golden Focus Windows shift in winter or exam weeks?",
+        "a": "Yes—daylight exposure and sleep debt shift circadian phase by 30–90 minutes, which is why ongoing lightweight check-ins outperform one-time chronotype quizzes."
+      }
+    ]
+  },
+  {
+    "slug": "25-5-vs-50-10-vs-flow-mode",
+    "title": "25/5 vs. 50/10 vs. Flow Mode: Choosing the Right Pomodoro Cadence for Your Brain State",
+    "category": "deep-work-methods",
+    "publishedAt": "2026-11-27",
+    "readMinutes": 6,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #00685f 0%, #062320 100%)",
+    "visualLabel": "ADAPTIVE POMODORO SYSTEMS",
+    "excerpt": "A rigid 25-minute timer works wonders for task initiation—until it interrupts a complex code refactor at minute 24. Here is how to match sprint length to task complexity and energy.",
+    "tldr": [
+      "No single Pomodoro length fits every task: starting friction, working-memory depth, and current physical energy require different cadences.",
+      "Use 15m Gentle Mode for low-energy starts, 25/5 for structured study and admin, 50/10 for deep architecture or writing, and Flow Mode when locked in.",
+      "Switching cadences intentionally prevents both premature burnout and frustrating mid-thought interruptions."
+    ],
+    "sections": [
+      {
+        "id": "why-one-timer-fails",
+        "heading": "1. Why a Single Fixed Timer Frustrates Makers",
+        "paragraphs": [
+          "Francesco Cirillo's classic 25/5 Pomodoro Technique solved a universal human problem: starting. Knowing you only have to focus for 25 minutes lowers limbic resistance immediately.",
+          "However, software engineering, academic writing, and design synthesis carry a 10-to-15-minute 'context loading' cost. If a harsh buzzer forces you to stop at minute 25 just as all variables fit in working memory, the tool works against your craft."
+        ]
+      },
+      {
+        "id": "four-cadence-matrix",
+        "heading": "2. The 4-Gear Bio-Adaptive Cadence Matrix",
+        "paragraphs": [
+          "Think of your focus timer like gears on a bicycle—you shift gears based on terrain and leg freshness, not pride:"
+        ],
+        "comparisonTable": {
+          "headers": ["Cadence Gear", "Best Used When", "Primary Cognitive Benefit"],
+          "rows": [
+            ["15m Gentle Mode", "Tired, anxious, or procrastinating", "Zero-intimidation ignition; keeps daily streak alive gently"],
+            ["25/5 Standard", "Studying flashcards, reading, bug triage", "Frequent hydration & 20-20-20 eye resets; crisp pacing"],
+            ["50/10 Deep Flow", "System design, essay drafting, math proofs", "Full 35+ minutes at peak working-memory depth"],
+            ["Overtime Flow Mode", "Deep in the zone as 00:00 approaches", "Counts upward past zero so momentum is never broken"]
+          ]
+        }
+      },
+      {
+        "id": "transition-rule",
+        "heading": "3. The Golden Rule of Break Quality",
+        "paragraphs": [
+          "Regardless of whether you run 25/5 or 50/10, a break only restores prefrontal capacity if you rest visual and executive circuits. Opening social media feeds floods your brain with rapid novelty, leaving you more scattered for Block #2 than if you had never stopped.",
+          "Keep breaks physical and quiet: stand up, pour 250 ml of water, gaze 20 feet away, and roll your shoulders five times."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "ADAPTIVE FOCUS ENGINE",
+      "title": "Shift Between 15m, 25m, 50m & Flow Mode in 1 Click",
+      "description": "Bflow gives you instant cadence presets on the Timer header plus Flow Mode overtime—and automatically suggests 15m Gentle Mode when your body check-in reports fatigue.",
+      "pills": ["15m / 25m / 50m Presets", "Flow Mode Overtime", "Custom Work Profiles"]
+    },
+    "faqs": [
+      {
+        "q": "Should beginners start with 25/5 or 50/10?",
+        "a": "Start your first morning block with 25/5 to warm up cleanly. Once engaged, switch to 50/10 or enable Flow Mode for deep creative or coding work."
+      },
+      {
+        "q": "How long should my break be if Flow Mode runs to 65 minutes?",
+        "a": "Aim for roughly a 5:1 work-to-recovery ratio—after a 60–65 minute Flow session, take a genuine 10–15 minute off-screen physical reset."
+      },
+      {
+        "q": "Can I create custom cadences like 40/8 for specific projects?",
+        "a": "Yes—in Bflow Settings > Work & Study Profiles, you can save custom focus, short-break, and long-break durations tailored to each workflow."
+      }
+    ]
+  },
+  {
+    "slug": "timeblocking-around-meetings-deep-work",
+    "title": "Timeblocking Around Meetings: Protecting Deep Work on a Fragmented Calendar",
+    "category": "deep-work-methods",
+    "publishedAt": "2026-11-24",
+    "readMinutes": 5,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #0c2e2a 0%, #008378 100%)",
+    "visualLabel": "CALENDAR & TIMEBLOCKING",
+    "excerpt": "Three scattered 30-minute meetings can quietly destroy an entire 8-hour workday. Learn how to rescue fragmented calendars using buffer-aware focus blocks.",
+    "tldr": [
+      "Unscheduled gaps of 35–50 minutes between meetings usually evaporate into Slack checking because decision friction is too high.",
+      "Pre-assigning specific sized tasks to open calendar windows eliminates 'what should I work on before my 2 PM call?' paralysis.",
+      "Adding a 5–10 minute decompression buffer after meetings prevents attention residue from bleeding into your next focus sprint."
+    ],
+    "sections": [
+      {
+        "id": "swiss-cheese-calendar",
+        "heading": "1. The 'Swiss Cheese' Calendar Trap",
+        "paragraphs": [
+          "Research on knowledge workers shows that an upcoming meeting in 45 minutes changes how people treat the present: fearing they won't finish anything substantial, they default to shallow inbox refreshing.",
+          "Over five workdays, four such 45-minute pockets equal three full hours of lost creative output every week—150 hours a year."
+        ]
+      },
+      {
+        "id": "matching-window-size",
+        "heading": "2. Matching Window Width to Task Depth",
+        "paragraphs": [
+          "Treat open calendar windows by exact duration tiers:",
+          "• 90+ Minute Open Window: Assign #1 Today's Deep Focus task (50m Deep Flow + 10m body reset + 25m polish).\n• 35–55 Minute Open Window: Assign a single pre-scoped 25m subtask—never an ambiguous multi-hour epic.\n• 15–25 Minute Gap: Run a 15m Gentle Block from your Light Tasks bucket or take an intentional hydration and eye break."
+        ],
+        "spotlight": {
+          "label": "Attention Residue Rule",
+          "text": "Sophie Leroy's research demonstrates that switching tasks without closure leaves cognitive 'residue.' Writing down one concrete 'Next Step' before joining a meeting cuts re-entry time in half afterward."
+        }
+      },
+      {
+        "id": "automated-day-planning",
+        "heading": "3. The 90-Second Morning Timeblock Ritual",
+        "paragraphs": [
+          "Spend 90 seconds with your morning water reviewing today's fixed meetings, picking no more than 3 priority outcomes, and slotting those blocks into your widest morning gaps. When the clock hits your block, press Cmd+Shift+S and execute without re-negotiating."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "SMART CALENDAR PLANNER",
+      "title": "Fit Focus Blocks Around Apple Calendar in 1 Click",
+      "description": "Bflow's optional read-only Apple Calendar view finds your real open focus windows and slots your top tasks around meetings—without ever uploading your schedule.",
+      "pills": ["Read-Only Apple Calendar", "1-Click Smart Plan", "Day / Week / Month Views"]
+    },
+    "faqs": [
+      {
+        "q": "Does connecting Apple Calendar upload my private events anywhere?",
+        "a": "Never. Bflow reads macOS EventKit locally in read-only mode on your Mac—no account, no cloud server, and revocable anytime in System Settings."
+      },
+      {
+        "q": "What happens when a meeting runs 15 minutes late and breaks my schedule?",
+        "a": "Re-run Smart Plan in one tap—Bflow recalculates your remaining open windows for the rest of the day in under a second."
+      },
+      {
+        "q": "How many hours of timeblocks should I schedule in an 8-hour day?",
+        "a": "Cap scheduled deep timeblocks at 3.5 to 5 hours so unexpected urgent items and physical recovery breaks fit without stress."
+      }
+    ]
+  },
+  {
+    "slug": "20-20-20-horizon-eye-reset-science",
+    "title": "Inside the 20-20-20 Horizon Reset: Relaxing Ciliary Eye Muscles Between Coding & Study Blocks",
+    "category": "body-eye-ergonomics",
+    "publishedAt": "2026-11-21",
+    "readMinutes": 5,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #062320 0%, #15803d 100%)",
+    "visualLabel": "OCULAR ERGONOMICS",
+    "excerpt": "Dry, burning eyes and evening brow headaches aren't inevitable side effects of MacBook work. Understand blink-rate suppression and why 20 full seconds of optical infinity works.",
+    "tldr": [
+      "Screen concentration cuts spontaneous human blink rate from ~18 blinks/minute down to 4–6 blinks/minute, evaporating the tear film.",
+      "Optical infinity begins around 20 feet (6 meters): gazing at or beyond that distance allows the ciliary muscle ring to completely relax.",
+      "It takes roughly 15–20 seconds for accommodation spasm and tear-film moisture to reset—glancing up for 2 seconds is not enough."
+    ],
+    "sections": [
+      {
+        "id": "blink-suppression",
+        "heading": "1. Why Screen Focus Drops Blink Rate by 66%",
+        "paragraphs": [
+          "Optometry studies measuring engineers and students reading dense text show a striking reflex: the harder your prefrontal cortex concentrates, the less frequently your eyelids blink—dropping from 15–20 times per minute in conversation to as few as 5 incomplete blinks per minute on code or PDFs.",
+          "Incomplete blinking starves the cornea of fresh lipid-layer tears, causing the gritty, burning sensation of Digital Eye Strain (Computer Vision Syndrome) by mid-afternoon."
+        ]
+      },
+      {
+        "id": "optical-infinity-mechanics",
+        "heading": "2. Why 20 Feet and Why 20 Full Seconds?",
+        "paragraphs": [
+          "Ophthalmologist Dr. Jeffrey Anshel popularized the 20-20-20 guideline based on ocular optics: light rays arriving from 20 feet (6 meters) or farther enter the eye nearly parallel, requiring zero muscular lens accommodation.",
+          "However, smooth muscle inside the ciliary body releases tension gradually. Looking across the room for two seconds barely begins relaxation; holding a soft gaze on distant trees, clouds, or buildings for a full 20 seconds combined with 3 slow, complete blinks resets both muscle tone and tear film."
+        ],
+        "spotlight": {
+          "label": "Clinical Takeaway",
+          "text": "Pairing the 20-second horizon gaze with three deliberate full eyelid squeezes restores meibomian lipid spread across the tear film, cutting afternoon dryness dramatically."
+        }
+      },
+      {
+        "id": "never-interrupt-mid-sentence",
+        "heading": "3. Respecting Flow: Break-Synced Eye Care",
+        "paragraphs": [
+          "Standalone break popups fail because they slam a fullscreen blackout over your IDE right as you are typing a tricky line of logic—training you to mash 'Skip' reflexively.",
+          "When eye resets are synchronized with your Pomodoro break or triggered in one click from your Menu Bar between commits, compliance jumps from 15% to over 80%."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "GUIDED 20-20-20 OVERLAY",
+      "title": "Gentle Horizon Eye Resets That Wait for Your Break",
+      "description": "Bflow waits politely until your focus sprint finishes, then guides a calm 20-second horizon countdown—or lets you start a 20s eye rest anytime right from your macOS Menu Bar.",
+      "pills": ["20s Guided Countdown", "Waits Until Sprint Ends", "Menu Bar 1-Tap Trigger"]
+    },
+    "faqs": [
+      {
+        "q": "What if my desk faces a wall with no window?",
+        "a": "Stand up and look down a hallway, out an adjacent doorway, or if truly enclosed, close your eyes gently for 20 seconds—darkness also releases accommodation tension and replenishes tears."
+      },
+      {
+        "q": "Do blue-light glasses replace the 20-20-20 rule?",
+        "a": "No. Clinical trials show daytime eye strain comes primarily from near-focus muscle lockup and reduced blinking rather than blue wavelengths."
+      },
+      {
+        "q": "How should I position my MacBook or external monitor?",
+        "a": "Place the screen an arm's length away (55–70 cm) with the top edge at or slightly below eye level so a slight downward gaze covers more of the eyeball with your upper lid."
+      }
+    ]
+  },
+  {
+    "slug": "mild-dehydration-working-memory-focus",
+    "title": "The 2% Rule: How Mild Dehydration Quietly Cuts Working Memory by 15% Before You Feel Thirsty",
+    "category": "body-eye-ergonomics",
+    "publishedAt": "2026-11-18",
+    "readMinutes": 5,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #006e2f 0%, #0d9488 100%)",
+    "visualLabel": "HYDRATION & COGNITION",
+    "excerpt": "Brain tissue is roughly 75% water. Discover why sipping steady 250 ml glasses across your focus blocks outperforms chugging a liter of water at 5 PM.",
+    "tldr": [
+      "Conscious thirst typically triggers only after 1–2% body-water loss—when working memory, alertness, and mood have already begun dipping.",
+      "Chugging huge volumes once or twice a day triggers rapid renal clearance; steady 250 ml sips every 60–90 minutes optimize cellular hydration.",
+      "Tying 1 glass of water to every second Pomodoro break builds an effortless 2,000 ml (8-glass) daily baseline."
+    ],
+    "sections": [
+      {
+        "id": "thirst-lag",
+        "heading": "1. Why Hyperfocus Silences Your Thirst Signal",
+        "paragraphs": [
+          "Anyone who codes, writes, or studies intensely knows the feeling of looking up four hours later with a parched mouth and an untouched mug. Deep task engagement suppresses interoceptive signals—your brain's awareness of internal thirst, bladder, and posture cues.",
+          "By the time dry mouth forces your attention, mild hypohydration has already increased cortisol and perceived task fatigue for the past 90 minutes."
+        ]
+      },
+      {
+        "id": "sip-vs-chug",
+        "heading": "2. Steady Micro-Hydration vs. Afternoon Chugging",
+        "paragraphs": [
+          "Drinking 1,000 ml all at once expands blood volume abruptly, triggering a physiological bolus response where kidneys rapidly excrete much of the fluid within 45 minutes.",
+          "Spacing eight 250 ml glasses evenly across an 8-to-10-hour waking workday keeps plasma osmolality steady without constant restroom interruptions."
+        ],
+        "comparisonTable": {
+          "headers": ["Daily Window", "Target Intake", "Simple Pomodoro Anchor"],
+          "rows": [
+            ["Morning Ignition (8–10 AM)", "2 glasses (500 ml)", "1 glass on waking + 1 after Sprint #1"],
+            ["Late Morning Deep Work (10–12:30)", "2 glasses (500 ml)", "1 glass per 50m cycle break"],
+            ["Post-Lunch Reset (1–3:30 PM)", "2 glasses (500 ml)", "Prevents 3 PM postprandial dip"],
+            ["Late Afternoon Wrap (3:30–6 PM)", "2 glasses (500 ml)", "Sustains evening clarity without waking at night"]
+          ]
+        }
+      },
+      {
+        "id": "habit-stacking",
+        "heading": "3. Habit-Stacking Hydration Into Focus Transitions",
+        "paragraphs": [
+          "Behavioral scientist BJ Fogg proved that habits stick fastest when anchored to an existing crisp cue (`After my Pomodoro chimes -> I tap +1 Water and drink`). Making logging visually satisfying—watching 8 clean mint-teal glasses fill up—gives your brain an immediate micro-reward."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "1-TAP HYDRATION TRAY",
+      "title": "Track 8 Daily Glasses Without Opening Another App",
+      "description": "Pour +250 ml in a single click from Bflow's Body & Health tab, Break Station, or straight from your macOS Menu Bar—complete with instant Undo (-1) if you misclick.",
+      "pills": ["8 × 250ml Visual Tray", "Menu Bar +1 Water", "Zero Guilt Streaks"]
+    },
+    "faqs": [
+      {
+        "q": "Is 8 glasses (2,000 ml) strictly required for everyone?",
+        "a": "Fluid needs vary with body size, climate, exercise, and water-rich foods, but 8 × 250 ml (2L) during desk hours is a practical, evidence-backed benchmark for most adults."
+      },
+      {
+        "q": "Should I drink cold or room-temperature water while studying?",
+        "a": "Both hydrate equally well; cool water can provide a mild trigeminal alertness boost during warm afternoons."
+      },
+      {
+        "q": "What if I accidentally tap the water button twice?",
+        "a": "Bflow includes a 1-click 'Undo -1' button right next to '+ Drink 1 Glass' so your daily log stays accurate effortlessly."
+      }
+    ]
+  }
+]

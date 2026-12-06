@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Bflow Bio-Performance Journal</title>
+    <link>https://bflowapp.github.io/bflow/blog/index.html</link>
+    <description>Science-backed guides on brain state, Pomodoro deep work methods, 20-20-20 eye &amp; hydration physiology, and private macOS workflows.</description>
+    <language>en-us</language>
+    <item>
+      <title>Why Your Focus Crashes at 3 PM: The Physiology of Hydration, Eye Strain, and Ultradian Sprints</title>
+      <link>https://bflowapp.github.io/bflow/blog/3pm-focus-crash-hydration-eye-strain.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/3pm-focus-crash-hydration-eye-strain.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Most knowledge workers blame afternoon brain fog on weak discipline. Neuroscience points to three reversible physical bottlenecks: mild 2% dehydration, ciliary eye muscle lockup, and unpaced ultradian depletion.</description>
+    </item>
+    <item>
+      <title>Mapping Your Golden Focus Windows: How 90-Minute Ultradian Cycles Beat 8-Hour Grind Culture</title>
+      <link>https://bflowapp.github.io/bflow/blog/ultradian-rhythms-golden-focus-windows.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/ultradian-rhythms-golden-focus-windows.html</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
+      <description>You only have 3 to 4 hours of true peak analytical bandwidth per day. Learn how to identify your personal Golden Focus Windows and align your hardest work with your biology.</description>
+    </item>
+    <item>
+      <title>25/5 vs. 50/10 vs. Flow Mode: Choosing the Right Pomodoro Cadence for Your Brain State</title>
+      <link>https://bflowapp.github.io/bflow/blog/25-5-vs-50-10-vs-flow-mode.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/25-5-vs-50-10-vs-flow-mode.html</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A rigid 25-minute timer works wonders for task initiation—until it interrupts a complex code refactor at minute 24. Here is how to match sprint length to task complexity and energy.</description>
+    </item>
+    <item>
+      <title>Timeblocking Around Meetings: Protecting Deep Work on a Fragmented Calendar</title>
+      <link>https://bflowapp.github.io/bflow/blog/timeblocking-around-meetings-deep-work.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/timeblocking-around-meetings-deep-work.html</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Three scattered 30-minute meetings can quietly destroy an entire 8-hour workday. Learn how to rescue fragmented calendars using buffer-aware focus blocks.</description>
+    </item>
+    <item>
+      <title>Inside the 20-20-20 Horizon Reset: Relaxing Ciliary Eye Muscles Between Coding &amp; Study Blocks</title>
+      <link>https://bflowapp.github.io/bflow/blog/20-20-20-horizon-eye-reset-science.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/20-20-20-horizon-eye-reset-science.html</guid>
+      <pubDate>Sat, 21 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Dry, burning eyes and evening brow headaches aren't inevitable side effects of MacBook work. Understand blink-rate suppression and why 20 full seconds of optical infinity works.</description>
+    </item>
+    <item>
+      <title>The 2% Rule: How Mild Dehydration Quietly Cuts Working Memory by 15% Before You Feel Thirsty</title>
+      <link>https://bflowapp.github.io/bflow/blog/mild-dehydration-working-memory-focus.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/mild-dehydration-working-memory-focus.html</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Brain tissue is roughly 75% water. Discover why sipping steady 250 ml glasses across your focus blocks outperforms chugging a liter of water at 5 PM.</description>
+    </item>
+    <item>
+      <title>The 3-Bucket Focus Queue: Why Deleting Your 40-Item Todo List Lowers Cortisol and Doubles Completion</title>
+      <link>https://bflowapp.github.io/bflow/blog/3-bucket-focus-queue-todo-list-cortisol.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/3-bucket-focus-queue-todo-list-cortisol.html</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Traditional task managers mingle six-month epics with 'buy batteries' in a single red-badged list of 43 overdue items. Discover the calm 3-Bucket Energy Queue.</description>
+    </item>
+    <item>
+      <title>Beating ADHD Task Paralysis: Why a 15-Minute Gentle Block Outperforms Willpower on Low-Battery Days</title>
+      <link>https://bflowapp.github.io/bflow/blog/15-minute-gentle-mode-adhd-task-paralysis.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/15-minute-gentle-mode-adhd-task-paralysis.html</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 GMT</pubDate>
+      <description>On low-dopamine or high-fatigue days, staring at a 50-minute timer feels like staring up a cliff. Here is how lowering the activation threshold unlocks action.</description>
+    </item>
+    <item>
+      <title>How to Study Dense Research PDFs Using 100% Offline AI on Your Mac (Zero Cloud Uploads)</title>
+      <link>https://bflowapp.github.io/bflow/blog/offline-ai-pdf-study-workflow-macos.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/offline-ai-pdf-study-workflow-macos.html</guid>
+      <pubDate>Mon, 09 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Uploading unpublished thesis data, confidential client specs, or medical notes to cloud chatbots is a privacy non-starter. Here is how local on-device RAG works on macOS.</description>
+    </item>
+    <item>
+      <title>The Zero-Friction Mac Desk Setup: Pairing Xcode, Figma, or Notion With an Always-on-Top Mini-Timer</title>
+      <link>https://bflowapp.github.io/bflow/blog/calm-macos-menubar-floating-timer-setup.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/calm-macos-menubar-floating-timer-setup.html</guid>
+      <pubDate>Fri, 06 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Cmd-Tabbing to check how much time is left on your Pomodoro exposes you to Slack badges and browser tabs. Keep calm visual pacing pinned right over your canvas.</description>
+    </item>
+    <item>
+      <title>The 7-Day Hydrated Deep Work Challenge: A Step-by-Step Bio-Performance Playbook</title>
+      <link>https://bflowapp.github.io/bflow/blog/7-day-hydrated-deep-work-challenge.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/7-day-hydrated-deep-work-challenge.html</guid>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Test the link between body state and cognitive output for yourself in one week: 3 daily priorities, 4 calm focus blocks, 8 glasses of water, and 4 horizon eye resets per day.</description>
+    </item>
+    <item>
+      <title>The Exam &amp; Thesis Marathon Blueprint: Sustaining 6 Hours of High-Retention Study Without Burnout</title>
+      <link>https://bflowapp.github.io/bflow/blog/exam-thesis-marathon-without-burnout.html</link>
+      <guid>https://bflowapp.github.io/bflow/blog/exam-thesis-marathon-without-burnout.html</guid>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 GMT</pubDate>
+      <description>Twelve-hour library cramming sessions produce diminishing returns after hour four. Use this two-wave biological schedule for medical boards, CS finals, and dissertations.</description>
+    </item>
+  </channel>
+</rss>

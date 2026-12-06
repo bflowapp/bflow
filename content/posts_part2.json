@@ -1,0 +1,403 @@
+[
+  {
+    "slug": "3-bucket-focus-queue-todo-list-cortisol",
+    "title": "The 3-Bucket Focus Queue: Why Deleting Your 40-Item Todo List Lowers Cortisol and Doubles Completion",
+    "category": "burnout-adhd-rhythm",
+    "publishedAt": "2026-11-15",
+    "readMinutes": 5,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #062320 0%, #ea580c 100%)",
+    "visualLabel": "ANTI-OVERWHELM ARCHITECTURE",
+    "excerpt": "Traditional task managers mingle six-month epics with 'buy batteries' in a single red-badged list of 43 overdue items. Discover the calm 3-Bucket Energy Queue.",
+    "tldr": [
+      "Viewing dozens of competing tasks simultaneously overloads prefrontal working memory (which holds only ~4 active chunks) and triggers avoidance.",
+      "Separating work into Today's Deep Focus (capped at 1–3 items), Up Next, and Light Tasks matches task difficulty to biological energy.",
+      "Finishing 3 meaningful priorities produces a clean end-of-day completion signal that protects evening rest."
+    ],
+    "sections": [
+      {
+        "id": "zeigarnik-overload",
+        "heading": "1. When Unfinished Lists Hijack Your Amygdala",
+        "paragraphs": [
+          "The Zeigarnik Effect shows that uncompleted intentions occupy background cognitive loops—unless they are trusted to a structured container. Unfortunately, modern GTD and Jira-style apps dump every Someday idea, client request, and overdue chore onto a single flat 'Today' screen.",
+          "When you open your laptop to 38 items—half with red overdue dates—your brain perceives an unwinnable threat. Procrastination in that moment isn't laziness; it is emotional self-defense against ambiguity."
+        ]
+      },
+      {
+        "id": "three-energy-buckets",
+        "heading": "2. Designing Around Human Energy: The 3 Buckets",
+        "paragraphs": [
+          "Instead of sorting tasks solely by arbitrary due dates, sort them by cognitive bandwidth:",
+          "1. Today's Deep Focus (Hard Cap: 1–3 Tasks): High-leverage creative, coding, or study outcomes reserved for your Golden Focus Windows.\n2. Up Next: Vetted priorities waiting calmly out of sight until Today's 1–3 items are finished.\n3. Light & Low-Energy Tasks: Invoices, file organization, formatting, and quick replies saved specifically for post-lunch or late-afternoon dips."
+        ],
+        "spotlight": {
+          "label": "Completion Psychology",
+          "text": "Behavioral experiments show professionals constrained to choosing 3 daily priorities complete more total high-impact work per week than peers maintaining open-ended 15-item daily lists."
+        }
+      },
+      {
+        "id": "inline-micro-steps",
+        "heading": "3. Synced Micro-Steps Right Beside the Timer",
+        "paragraphs": [
+          "Even a single Deep Focus task like 'Implement OAuth Flow' or 'Write Literature Review' can feel intimidating until broken into 3–5 concrete micro-steps. Checking off small steps directly inside your timer view delivers steady dopamine reinforcement every 15–20 minutes."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "FOCUS QUEUE & WORKSPACES",
+      "title": "Trade Backlog Guilt for a Calm 3-Bucket Rhythm",
+      "description": "Bflow organizes every project into Today's Deep Focus, Up Next, and Light Tasks—with inline small steps synced directly to your Focus Timer and Mini-Timer.",
+      "pills": ["1–3 Deep Focus Cap", "Light Tasks Bucket", "Synced Inline Steps"]
+    },
+    "faqs": [
+      {
+        "q": "What if my job genuinely throws 10 urgent requests at me in one day?",
+        "a": "Keep quick 5-minute replies in Light Tasks and batch them into one 25m admin sprint, reserving Today's Deep Focus strictly for the 1–3 deliverables that move the needle."
+      },
+      {
+        "q": "Can I separate client or university courses inside the 3-Bucket Queue?",
+        "a": "Yes—Bflow's color-coded Project Workspaces let you filter the 3-Bucket Queue by course, client, or product in a single click."
+      },
+      {
+        "q": "What happens to unfinished tasks at midnight?",
+        "a": "Zero red shaming badges. Bflow keeps them cleanly in your queue so tomorrow starts calm and intentional."
+      }
+    ]
+  },
+  {
+    "slug": "15-minute-gentle-mode-adhd-task-paralysis",
+    "title": "Beating ADHD Task Paralysis: Why a 15-Minute Gentle Block Outperforms Willpower on Low-Battery Days",
+    "category": "burnout-adhd-rhythm",
+    "publishedAt": "2026-11-12",
+    "readMinutes": 6,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #0a3631 0%, #f97316 100%)",
+    "visualLabel": "NEURODIVERGENT FLOW",
+    "excerpt": "On low-dopamine or high-fatigue days, staring at a 50-minute timer feels like staring up a cliff. Here is how lowering the activation threshold unlocks action.",
+    "tldr": [
+      "Task initiation paralysis happens when perceived effort exceeds available tonic dopamine—making 'just force yourself for an hour' counterproductive.",
+      "Shrinking the commitment to a 15-minute Gentle Block + 1 tiny concrete first step drops activation friction below the brain's threat threshold.",
+      "Once in motion for 8–10 minutes, phasic dopamine rises naturally—letting you either stop proudly at 15:00 or glide effortlessly into Flow Mode."
+    ],
+    "sections": [
+      {
+        "id": "anatomy-of-paralysis",
+        "heading": "1. Why 'Just Start' Fails Executive Dysfunction",
+        "paragraphs": [
+          "For ADHD and burnout-sensitive brains, task initiation is governed by interest, novelty, urgency, and perceived tractability—not moral character. When a project feels huge and your physical battery is at 30%, a 50-minute timer triggers an all-or-nothing freeze: because you can't sustain 50 minutes, you do zero minutes.",
+          "Punitive productivity apps make this worse by killing virtual trees or resetting streaks to zero when you have a human low-energy day."
+        ]
+      },
+      {
+        "id": "activation-energy",
+        "heading": "2. Lowering Cognitive Activation Energy to 15 Minutes",
+        "paragraphs": [
+          "In chemistry, catalysts accelerate reactions by lowering the activation energy barrier. A 15-minute Gentle Mode sprint acts as a behavioral catalyst:",
+          "Anyone can tolerate opening one file and writing three rough bullet points for 15 minutes—especially when permission to stop at 15:00 is 100% genuine. Paradoxically, removing the obligation to grind for an hour makes continuing past minute 15 dramatically more likely."
+        ],
+        "comparisonTable": {
+          "headers": ["Low-Battery Response", "All-or-Nothing Grind Approach", "Bflow 15m Gentle Mode Approach"],
+          "rows": [
+            ["Mental Barrier", "50m feels impossible -> 3h guilt scrolling", "15m feels safe -> starts within 30 seconds"],
+            ["Task Selection", "Stares at hardest ambiguous epic", "Picks 1 micro-step or Light Task"],
+            ["End-of-Day Result", "0 minutes logged + high self-criticism", "30–60m meaningful progress + nervous system intact"]
+          ]
+        }
+      },
+      {
+        "id": "ai-task-shredder",
+        "heading": "3. Pair Gentle Mode With 1-Click Task Splitting",
+        "paragraphs": [
+          "Ambiguity is the twin brother of paralysis. Instead of spending mental energy figuring out where to begin 'Prepare Cardiology Exam Deck', let an offline assistant split the title into three bite-sized 15–25 minute steps, then start Step #1 immediately."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "BIO-ADAPTIVE GENTLE MODE",
+      "title": "A Timer That Adapts When Your Battery Is Low",
+      "description": "Tap 'Need Recovery' or 'A Bit Tired' on Bflow's Body Care screen and switch your timer to 15m Gentle Mode in one click—keeping momentum alive on hard days.",
+      "pills": ["1-Tap 15m Gentle Mode", "1-Click AI Step Splitter", "Non-Punitive Design"]
+    },
+    "faqs": [
+      {
+        "q": "Does a 15-minute block actually accomplish real work?",
+        "a": "Four gentle 15-minute blocks across a tough day equal a full focused hour—infinitely better than zero minutes lost to task paralysis, and often enough to spark deep momentum."
+      },
+      {
+        "q": "What soundscape works best for ADHD focus?",
+        "a": "Steady acoustic backdrops without lyrics—such as soft Rain, Forest wind, or gentle Cafe murmur built into Bflow—mask sudden environmental noises without competing for language-processing bandwidth."
+      },
+      {
+        "q": "What if 15 minutes ends right as I finally click into hyperfocus?",
+        "a": "Turn on Flow Mode so the clock glides smoothly past 00:00 without snapping you out of focus."
+      }
+    ]
+  },
+  {
+    "slug": "offline-ai-pdf-study-workflow-macos",
+    "title": "How to Study Dense Research PDFs Using 100% Offline AI on Your Mac (Zero Cloud Uploads)",
+    "category": "private-ai-mac-workflows",
+    "publishedAt": "2026-11-09",
+    "readMinutes": 6,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #062320 0%, #00685f 100%)",
+    "visualLabel": "LOCAL AI & PRIVACY",
+    "excerpt": "Uploading unpublished thesis data, confidential client specs, or medical notes to cloud chatbots is a privacy non-starter. Here is how local on-device RAG works on macOS.",
+    "tldr": [
+      "Apple Silicon unified memory and Metal GPU acceleration allow compact language models to index and answer questions over PDFs entirely offline.",
+      "Active recall beats passive re-reading: asking targeted synthesis questions after each 25m reading sprint doubles long-term retention.",
+      "Zero accounts, zero API keys, and zero network calls mean you can study on airplanes, in libraries, or under strict client NDAs."
+    ],
+    "sections": [
+      {
+        "id": "privacy-dilemma",
+        "heading": "1. Why Researchers & Freelancers Need Local-First AI",
+        "paragraphs": [
+          "Cloud AI tools are convenient until you work with proprietary source code, unpublished lab findings, legal contracts, or personal health and mood logs. Every cloud prompt leaves your machine.",
+          "Modern macOS hardware flips the equation: local SQLite vector indexing paired with an optional on-device GGUF model runs inference directly on your Mac's GPU—delivering instant task breakdowns and study Q&A even with Wi-Fi switched completely off."
+        ]
+      },
+      {
+        "id": "active-recall-loop",
+        "heading": "2. The 3-Step Active Recall PDF Loop",
+        "paragraphs": [
+          "Highlighting 60% of a PDF in yellow creates an 'illusion of competence' without encoding retrieval pathways. Use this active loop instead:",
+          "• Step 1 (25m Read & Annotate Sprint): Read one section with Bflow's Floating Mini-Timer visible.\n• Step 2 (Closed-Book Recall): Before looking back, write 3 bullet points from memory.\n• Step 3 (Local RAG Verification + Eye Reset): Ask Bflow's Study Vault to quiz you on edge cases from the indexed PDF, then take your 20-second eye rest."
+        ],
+        "spotlight": {
+          "label": "Zero-Download Instant Start",
+          "text": "Don't want to download a 1.9 GB model right away? Bflow ships with a 0 MB built-in offline engine for instant task splitting and daily planning out of the box, with optional one-click model download whenever you want deep document Q&A."
+        }
+      },
+      {
+        "id": "turning-answers-into-tasks",
+        "heading": "3. Turning Study Insights Directly Into Actionable Steps",
+        "paragraphs": [
+          "Chatbots in separate browser tabs create copy-paste friction. When your assistant lives inside your focus workspace, one tap on '+ Save as Focus Task' or '▶ Start 25m Timer' turns a study plan directly into an active sprint."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "100% ON-DEVICE AI VAULT",
+      "title": "Private Task Splitting & Study PDF Q&A on Your Mac",
+      "description": "Index local PDFs, break down complex specs, and ask context-aware focus questions—processed 100% locally on your Mac with zero accounts and Data Not Collected privacy.",
+      "pills": ["Local SQLite RAG Vault", "0MB Instant + Metal LLM", "Data Not Collected"]
+    },
+    "faqs": [
+      {
+        "q": "Does Bflow send my tasks, notes, or PDFs to OpenAI or any external server?",
+        "a": "No. Bflow has zero cloud backend and zero analytics SDKs. Every task, mood log, and indexed PDF stays inside your sandboxed macOS container."
+      },
+      {
+        "q": "How much disk space does the optional local model use?",
+        "a": "Bflow's built-in smart engine uses 0 MB extra space and works immediately; the optional language model for richer Q&A is roughly 1.9 GB and can be removed anytime."
+      },
+      {
+        "q": "Does it work on flights or cafés without Wi-Fi?",
+        "a": "100% yes—timers, queues, calendar planning, health logs, CSV/PDF exports, and on-device AI all work completely offline."
+      }
+    ]
+  },
+  {
+    "slug": "calm-macos-menubar-floating-timer-setup",
+    "title": "The Zero-Friction Mac Desk Setup: Pairing Xcode, Figma, or Notion With an Always-on-Top Mini-Timer",
+    "category": "private-ai-mac-workflows",
+    "publishedAt": "2026-11-06",
+    "readMinutes": 5,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #1c2d2b 0%, #0d9488 100%)",
+    "visualLabel": "MACOS DESK CRAFT",
+    "excerpt": "Cmd-Tabbing to check how much time is left on your Pomodoro exposes you to Slack badges and browser tabs. Keep calm visual pacing pinned right over your canvas.",
+    "tldr": [
+      "Every Cmd+Tab away from your IDE or document carries a hidden risk of notification hijacking.",
+      "An Always-on-Top Floating Mini-Timer + Menu Bar controls let you start sprints, check off micro-steps, and log water without leaving fullscreen work.",
+      "Binding a global shortcut (Cmd+Shift+S) turns starting deep work into pure muscle memory."
+    ],
+    "sections": [
+      {
+        "id": "cmd-tab-tax",
+        "heading": "1. Eliminating the 'Cmd+Tab Tax'",
+        "paragraphs": [
+          "Human-computer interaction studies show it takes an average of 23 minutes to regain full cognitive depth after an unplanned digital detour—and most detours begin with a harmless Cmd+Tab to check a timer or checklist.",
+          "On macOS, the cleanest antidote is peripheral awareness: keeping a compact, calm visual anchor in the corner of your screen or Menu Bar so your main window never loses focus."
+        ]
+      },
+      {
+        "id": "three-layer-mac-setup",
+        "heading": "2. The 3-Layer Calm macOS Setup",
+        "paragraphs": [
+          "Configure your Mac in under two minutes for effortless daily flow:\n1. Fullscreen or Split Canvas: Keep only your primary creation tool (VS Code, Xcode, Figma, Obsidian, or Preview) open.\n2. Corner Floating Mini-Timer: Pop Bflow into Mini-Mode in the bottom-right corner—showing your breathing countdown ring, active task, next inline step, and 1-tap water count.\n3. Menu Bar + Global Hotkey (Cmd+Shift+S): Start/pause sprints, pour +1 glass of water, or trigger a 20-second eye rest without ever opening the main window."
+        ],
+        "comparisonTable": {
+          "headers": ["Action", "Browser Tab Timer", "Native macOS Bflow Setup"],
+          "rows": [
+            ["Check Time Remaining", "Cmd+Tab into 30-tab browser", "Glance at corner Mini-Timer or Menu Bar"],
+            ["Start / Pause Sprint", "Hunt for pinned tab", "Press Cmd+Shift+S from any app"],
+            ["Log Water / Eye Rest", "Open separate phone app", "1 click in Menu Bar or Mini-Timer"],
+            ["CPU / RAM Footprint", "Heavy Electron/Browser overhead", "Lightweight native macOS build"]
+          ]
+        }
+      },
+      {
+        "id": "focus-shield",
+        "heading": "3. Silencing Alert Noise During Sprints",
+        "paragraphs": [
+          "Pair your visual setup with macOS Focus / Do Not Disturb during active 25m and 50m blocks, allowing notifications back in only after your post-sprint hydration and eye reset."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "NATIVE FOR MACOS",
+      "title": "Floating Mini-Timer, Menu Bar & Global Shortcuts",
+      "description": "Designed specifically for Mac creators and students—pop out the Always-on-Top Mini-Timer, control body care from the Menu Bar, and toggle focus with Cmd+Shift+S.",
+      "pills": ["Always-on-Top Mini-Timer", "Menu Bar Controls", "Cmd+Shift+S Hotkey"]
+    },
+    "faqs": [
+      {
+        "q": "Can I switch seamlessly between the compact Mini-Timer and the full studio window?",
+        "a": "Yes—one click on 'Mini' shrinks Bflow into a corner companion, and one click on 'Full' restores your complete multi-tab studio workspace."
+      },
+      {
+        "q": "Does Bflow run natively on Apple Silicon (M1/M2/M3/M4) and Intel Macs?",
+        "a": "Yes—Bflow is built as a Universal macOS binary supporting macOS 13.0 Ventura and newer."
+      },
+      {
+        "q": "Can Bflow launch quietly in my Menu Bar when I log into my Mac?",
+        "a": "Yes—toggle 'Launch at macOS Login' in Settings so your timer and hydration tracker are ready every morning."
+      }
+    ]
+  },
+  {
+    "slug": "7-day-hydrated-deep-work-challenge",
+    "title": "The 7-Day Hydrated Deep Work Challenge: A Step-by-Step Bio-Performance Playbook",
+    "category": "playbooks-challenges",
+    "publishedAt": "2026-11-03",
+    "readMinutes": 7,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #062320 0%, #22c55e 100%)",
+    "visualLabel": "7-DAY PRACTICAL PLAYBOOK",
+    "excerpt": "Test the link between body state and cognitive output for yourself in one week: 3 daily priorities, 4 calm focus blocks, 8 glasses of water, and 4 horizon eye resets per day.",
+    "tldr": [
+      "Don't overhaul your entire life at once—commit to a concrete, measurable 7-day experiment linking focus blocks with hydration and eye care.",
+      "Daily Rule: Cap Today's Deep Focus at ≤ 3 tasks, complete 4 Pomodoro blocks, log 8 glasses of water, and take 4 × 20-second eye resets.",
+      "By Day 5, most participants report noticeably clearer 4 PM thinking, fewer tension headaches, and calmer evenings."
+    ],
+    "sections": [
+      {
+        "id": "challenge-rules",
+        "heading": "1. The 4 Simple Daily Rules (Monday to Sunday)",
+        "paragraphs": [
+          "High output becomes effortless when rules are crystal clear and binary. For the next seven days, follow this exact baseline:",
+          "• Rule 1 — Max 3 Deep Focus Tasks: Every morning, pick 1 to 3 outcomes for Today's Deep Focus. Everything else goes into Up Next or Light Tasks.\n• Rule 2 — 4 Protected Focus Sprints: Complete at least four blocks (15m, 25m, or 50m depending on your energy).\n• Rule 3 — 8 Glasses of Water (2,000 ml): Log 1 glass on waking and 1 glass after every focus break.\n• Rule 4 — 4 Horizon Eye Resets: Run a 20-second guided distant gaze after each of your four core blocks."
+        ]
+      },
+      {
+        "id": "day-by-day-arc",
+        "heading": "2. What to Expect From Day 1 to Day 7",
+        "paragraphs": [
+          "Understanding the physiological adaptation curve keeps you consistent through mid-week:"
+        ],
+        "comparisonTable": {
+          "headers": ["Phase", "Typical Sensation", "Key Focus Tip"],
+          "rows": [
+            ["Days 1–2 (Reset)", "Surprised how often you used to skip water", "Keep a full carafe right next to your trackpad"],
+            ["Days 3–4 (Calibration)", "Evening eye burn & brow tightness fade noticeably", "Rate mood & energy after blocks to train Insights"],
+            ["Days 5–7 (Flow)", "3 PM slump softens; 3 daily tasks finish earlier", "Review your newly unlocked Golden Focus Windows on Day 7"]
+          ]
+        }
+      },
+      {
+        "id": "low-energy-clause",
+        "heading": "3. The Zero-Guilt Safety Valve",
+        "paragraphs": [
+          "If one day brings poor sleep or heavy meetings, switch all four blocks to 15-minute Gentle Mode. Four 15-minute blocks + 8 glasses of water still counts as a 100% victory—consistency always beats intensity."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "FREE FOREVER CHALLENGE KIT",
+      "title": "Run the Entire 7-Day Challenge Free in Bflow",
+      "description": "Every tool needed for the 7-Day Hydrated Deep Work Challenge—Pomodoro timer, Mini-Timer, 3-Bucket Queue, 8-glass water tray, 20s eye rest, and 7-day Insights—is 100% free forever.",
+      "pills": ["Free Forever Core", "Zero Sign-Up Needed", "7-Day Rhythm Insights"]
+    },
+    "faqs": [
+      {
+        "q": "Do I need a paid subscription to complete the 7-Day Challenge?",
+        "a": "Not at all! Bflow's timer, Mini-Timer, Focus Queue, Body & Eye Care, and 7-day Rhythm Insights are completely free forever—with zero automatic paywalls on Day 1."
+      },
+      {
+        "q": "Should I run the challenge on weekends too?",
+        "a": "On Saturday and Sunday, feel free to run just 1 or 2 gentle reading/planning blocks while keeping the 8-glass hydration and eye-care habit active."
+      },
+      {
+        "q": "How can I share my setup or progress?",
+        "a": "Tag @getbflow with #getbflow on Instagram, TikTok, or YouTube—we love featuring calm Mac desk setups from the community!"
+      }
+    ]
+  },
+  {
+    "slug": "exam-thesis-marathon-without-burnout",
+    "title": "The Exam & Thesis Marathon Blueprint: Sustaining 6 Hours of High-Retention Study Without Burnout",
+    "category": "playbooks-challenges",
+    "publishedAt": "2026-10-30",
+    "readMinutes": 6,
+    "featured": false,
+    "visualBg": "linear-gradient(135deg, #005049 0%, #062320 100%)",
+    "visualLabel": "STUDENT & RESEARCHER BLUEPRINT",
+    "excerpt": "Twelve-hour library cramming sessions produce diminishing returns after hour four. Use this two-wave biological schedule for medical boards, CS finals, and dissertations.",
+    "tldr": [
+      "Memory consolidation happens during rest intervals and sleep—cramming 10 unpaused hours overwrites earlier material through retroactive interference.",
+      "Split high-volume study days into Wave 1 (Morning Encoding: 3 × 50/10 blocks) and Wave 2 (Afternoon Retrieval & Practice Problems: 3 × 25/5 blocks).",
+      "Protecting hydration, vision, and a hard evening cutoff preserves multi-week exam stamina."
+    ],
+    "sections": [
+      {
+        "id": "why-12h-cramming-fails",
+        "heading": "1. The Illusion of the 12-Hour Library Grind",
+        "paragraphs": [
+          "During finals or thesis deadlines, students often equate hours seated in the library with knowledge retained. Cognitive psychology tells a different story: after roughly 3 hours of continuous encoding without true nervous-system recovery, hippocampal encoding efficiency plummets while error rates soar.",
+          "Six crisp, biologically protected hours of active recall routinely beat 11 blurry hours of exhausted re-reading."
+        ]
+      },
+      {
+        "id": "two-wave-schedule",
+        "heading": "2. The Two-Wave 6-Hour Study Architecture",
+        "paragraphs": [
+          "Structure marathon days around how memory encodes and consolidates:",
+          "• Wave 1 — Morning Deep Encoding (9:00 AM – 12:00 PM): Run three 50/10 blocks on your hardest new material or thesis writing. After every 50m block: 250 ml water + 20s distant window gaze + 1 minute standing shoulder stretch.\n• Midday Biological Recharge (12:00 PM – 1:45 PM): Protein-rich meal, 20-minute outdoor walk (optic flow lowers amygdala stress), zero study guilt.\n• Wave 2 — Afternoon Active Retrieval (1:45 PM – 4:45 PM): Switch to crisper 25/5 sprints focused on practice questions, flashcards, code exercises, or local PDF Q&A quizzes."
+        ],
+        "spotlight": {
+          "label": "Neurobiology of Optic Flow",
+          "text": "Walking outdoors at midday generates lateral 'optic flow' across the retina AND exposes eyes to natural daylight (>10,000 lux), calming stress circuits while anchoring tonight's deep slow-wave memory sleep."
+        }
+      },
+      {
+        "id": "evening-shutdown",
+        "heading": "3. The 2-Minute Evening Shutdown Ritual",
+        "paragraphs": [
+          "Before closing your MacBook, queue tomorrow morning's exact 3 Deep Focus topics so morning-you starts studying within 60 seconds of sitting down—allowing your brain to detach guilt-free all evening."
+        ]
+      }
+    ],
+    "productCallout": {
+      "badge": "BUILT FOR LONG STUDY SEASONS",
+      "title": "Your Calm Exam & Thesis Companion on macOS",
+      "description": "Combine 50/10 & 25/5 Pomodoro waves, ambient Rain/Forest audio, 20-20-20 eye protection, and offline PDF study Q&A in one distraction-free Mac app.",
+      "pills": ["50/10 & 25/5 Waves", "Ambient Rain & Forest", "Offline Study PDF Vault"]
+    },
+    "faqs": [
+      {
+        "q": "Should I study new material or do practice questions in the afternoon?",
+        "a": "Save heavy new conceptual reading or writing for your morning peak, and use interactive practice problems or active-recall quizzing in the afternoon when active engagement keeps alertness high."
+      },
+      {
+        "q": "How do I avoid phone distraction during 5- or 10-minute breaks?",
+        "a": "Leave your phone in your backpack across the room and let Bflow's Break Station guide your 60 seconds: drink water, rest eyes 20 feet away, and stretch."
+      },
+      {
+        "q": "Can I export my weekly study hours to review my exam prep consistency?",
+        "a": "Yes—export session logs anytime as CSV for free, or generate clean executive PDF summaries with Bflow Pro."
+      }
+    ]
+  }
+]

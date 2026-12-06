@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "brain-state-science",
+    "name": "Brain & State Science",
+    "shortName": "Brain & State",
+    "icon": "🧠",
+    "pillClass": "pill-teal",
+    "iconClass": "icon-teal",
+    "tagline": "Ultradian 90-minute cycles, dopamine baseline protection & circadian peak windows.",
+    "description": "Peer-grounded breakdowns of how prefrontal focus, ultradian alertness waves, and biological state govern real-world cognitive performance."
+  },
+  {
+    "slug": "deep-work-methods",
+    "name": "Deep Work & Study Methods",
+    "shortName": "Deep Work Methods",
+    "icon": "⏱️",
+    "pillClass": "pill-teal",
+    "iconClass": "icon-teal",
+    "tagline": "Adaptive 15/25/50m Pomodoro, Flow Mode, Timeblocking & Active Recall.",
+    "description": "Practical execution systems for developers, writers, and researchers to enter deep concentration rapidly and protect uninterrupted cognitive flow."
+  },
+  {
+    "slug": "body-eye-ergonomics",
+    "name": "Body, Eye & Hydration Care",
+    "shortName": "Body & Eye Care",
+    "icon": "💧",
+    "pillClass": "pill-green",
+    "iconClass": "icon-green",
+    "tagline": "20-20-20 ciliary muscle resets, hydration cognition & desk posture release.",
+    "description": "Physiological micro-habits that eliminate computer eye strain, tension headaches, and mild dehydration before they degrade your mental clarity."
+  },
+  {
+    "slug": "burnout-adhd-rhythm",
+    "name": "Burnout & ADHD Rhythm",
+    "shortName": "Burnout & ADHD",
+    "icon": "🌿",
+    "pillClass": "pill-orange",
+    "iconClass": "icon-orange",
+    "tagline": "Ending task paralysis, 3-Priority Focus Queues & 15m Gentle Mode pacing.",
+    "description": "Compassionate, nervous-system-aware strategies for neurodivergent and burnout-sensitive minds to build momentum without guilt or overwhelm."
+  },
+  {
+    "slug": "private-ai-mac-workflows",
+    "name": "Private AI & Mac Workflows",
+    "shortName": "Private AI & Mac",
+    "icon": "",
+    "pillClass": "pill-teal",
+    "iconClass": "icon-dark",
+    "tagline": "100% offline task splitting, local PDF study Q&A & Menu Bar setups.",
+    "description": "Tactile macOS workflows combining on-device AI assistants, always-on-top Mini-Timers, and local-first privacy alongside Xcode, VS Code, Figma, and Notion."
+  },
+  {
+    "slug": "playbooks-challenges",
+    "name": "Playbooks & Challenges",
+    "shortName": "Playbooks",
+    "icon": "⚡",
+    "pillClass": "pill-green",
+    "iconClass": "icon-green",
+    "tagline": "Step-by-step 7-day challenges, exam marathons & sustainable daily routines.",
+    "description": "Ready-to-run daily blueprints that turn cognitive science and physical recovery into effortless automatic habits."
+  }
+]

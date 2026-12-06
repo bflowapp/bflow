@@ -1,36 +1,649 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bflow — Support</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bflow — Calm macOS Focus Timer, Body Care &amp; Private On-Device AI</title>
+  <meta name="description" content="Work deeper. Stay fresh. Bflow is the calm macOS Pomodoro timer that syncs deep work &amp; study sprints with 1-tap hydration, 20-20-20 eye resets, and 100% private local AI.">
+  <link rel="canonical" href="https://bflowapp.github.io/bflow/">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/images/logo.png">
+  <link rel="alternate" type="application/rss+xml" title="Bflow Bio-Performance Journal" href="https://bflowapp.github.io/bflow/rss.xml">
+
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bflow">
+  <meta property="og:title" content="Bflow — Calm macOS Focus Timer, Body Care &amp; Private On-Device AI">
+  <meta property="og:description" content="Work deeper. Stay fresh. Bflow is the calm macOS Pomodoro timer that syncs deep work &amp; study sprints with 1-tap hydration, 20-20-20 eye resets, and 100% private local AI.">
+  <meta property="og:url" content="https://bflowapp.github.io/bflow/">
+  <meta property="og:image" content="https://bflowapp.github.io/bflow/assets/images/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bflow — Calm macOS Focus Timer, Body Care &amp; Private On-Device AI">
+  <meta name="twitter:description" content="Work deeper. Stay fresh. Bflow is the calm macOS Pomodoro timer that syncs deep work &amp; study sprints with 1-tap hydration, 20-20-20 eye resets, and 100% private local AI.">
+  <meta name="twitter:image" content="https://bflowapp.github.io/bflow/assets/images/og-cover.png">
+
+  <!-- Typography & Stitch Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bflow: Pomodoro & Focus Timer","operatingSystem":"macOS 13.0+","applicationCategory":"ProductivityApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calm macOS Pomodoro focus timer that pairs deep work and study sprints with 1-tap hydration, 20-20-20 eye resets, and a 100% private on-device AI assistant."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is my data stored? Does Bflow require an account?","acceptedAnswer":{"@type":"Answer","text":"Everything you create in Bflow—tasks, focus sessions, hydration and eye-rest logs, mood check-ins, and indexed study PDFs—stays 100% locally in a sandboxed SQLite database on your Mac. There is no account, no cloud sync server, no analytics SDK, and zero tracking (App Store Privacy label: Data Not Collected)."}},{"@type":"Question","name":"What is included in Bflow Free vs. Bflow Pro?","acceptedAnswer":{"@type":"Answer","text":"Bflow is free forever for daily focus: 15/25/50m Pomodoro & Flow Mode, Always-on-Top Floating Mini-Timer, Menu Bar controls, 3-Bucket Focus Queue (up to 2 Project Workspaces), 8-glass hydration & guided 20-20-20 eye care, Calendar view, 7-day Insights, and 3 AI assistant actions per day (with zero automatic paywalls on Day 1). Bflow Pro unlocks unlimited AI actions, unlimited Project Workspaces, 30-day Insights, PDF reports, Study PDF & image Q&A, and custom work profiles."}},{"@type":"Question","name":"How does the on-device AI Assistant work offline?","acceptedAnswer":{"@type":"Answer","text":"Bflow ships with a 0 MB built-in smart offline engine so task breakdown, daily Smart Plan scheduling, and grounded coaching work immediately on first launch with zero downloads. Optionally, you can download a ~1.9 GB local language model inside the AI Companion tab for richer multi-turn conversations and local PDF study Q&A—processed strictly on your Mac."}},{"@type":"Question","name":"How do I connect Apple Calendar or fix missing events?","acceptedAnswer":{"@type":"Answer","text":"Apple Calendar integration is optional and 100% read-only on your Mac. Allow Bflow in macOS System Settings → Privacy & Security → Calendars (Full Access), then click 'Connect Calendar' on Bflow's Calendar tab."}},{"@type":"Question","name":"How do I restore my purchase or manage my subscription?","acceptedAnswer":{"@type":"Answer","text":"To restore on any Mac signed into the same Apple ID, open Bflow → Settings → Membership → 'Restore Purchases'. To manage or cancel an auto-renewing subscription anytime, open macOS System Settings → your Apple ID → Media & Purchases → Subscriptions."}}]}</script>
 </head>
 <body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-link" href="./index.html">
+      <img class="brand-mark" src="./assets/images/logo.png" alt="Bflow logo" width="34" height="34">
+      <span>Bflow</span>
+    </a>
+
+    <nav class="nav-links" data-nav-links aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#science">Body Science</a>
+      <a href="#workflows">Workflows</a>
+      <a href="#pricing">Pricing</a>
+      <a href="./blog/index.html" class="">Blog</a>
+      <a href="#support" class="">Support</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm" href="#download" data-download-cta> Download for Mac</a>
+      <button class="mobile-menu-btn" type="button" data-mobile-toggle aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
 <main>
-<h1>Bflow Support</h1>
-<p class="lead">Bflow is a calm, private focus timer for macOS: Pomodoro focus blocks, body-care breaks and an on-device assistant.</p>
+  <!-- 1. Dark Neo-Teal Hero + Interactive Live macOS Simulator -->
+  <section class="hero-wrap">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-grid">
+          <div>
+            <span class="pill pill-dark"> NATIVE MACOS • 100% OFFLINE &amp; PRIVATE</span>
+            <h1 class="hero-title">
+              Work Deeper. Stay Fresh.<br>
+              <span class="accent-mint">Peak Output Starts With Your Body State.</span>
+            </h1>
+            <p class="hero-lead">
+              Most timers push you to grind until dry eyes and 3 PM brain fog ruin your best hours. Bflow pairs calm 15 / 25 / 50-minute focus blocks with 1-tap hydration, guided 20-20-20 eye resets, and a private on-device AI assistant.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#download" data-download-cta> Download Free for Mac</a>
+              <a class="btn btn-ghost-dark" href="./blog/index.html">Explore the Science →</a>
+            </div>
+            <div class="hero-trust">
+              <span>✓ macOS 13+ (Apple Silicon &amp; Intel)</span>
+              <span>✓ No Account Needed</span>
+              <span>✓ Data Not Collected</span>
+            </div>
+          </div>
 
-<h2>Contact</h2>
-<p>Questions, bugs or feature ideas: <a href="mailto:bflow.support@gmail.com">bflow.support@gmail.com</a>. We usually reply within 2 business days.</p>
+          <!-- Interactive Live Simulator -->
+          <div class="mac-simulator" aria-label="Interactive Bflow macOS Preview">
+            <div class="mac-titlebar">
+              <div class="traffic-dots">
+                <i class="dot-red"></i><i class="dot-yellow"></i><i class="dot-green"></i>
+              </div>
+              <div class="sim-mode-tabs" role="tablist" aria-label="Focus cadence">
+                <button type="button" class="sim-mode-btn" data-sim-minutes="15" data-sim-label="Gentle Recovery">15m Gentle</button>
+                <button type="button" class="sim-mode-btn active" data-sim-minutes="25" data-sim-label="Standard Flow">25m Standard</button>
+                <button type="button" class="sim-mode-btn" data-sim-minutes="50" data-sim-label="Deep Flow">50m Deep</button>
+              </div>
+              <span style="font-size:0.68rem; font-weight:700; color:var(--teal-deep);">Try Live ↓</span>
+            </div>
 
-<h2>Common questions</h2>
-<h3>Where is my data stored?</h3>
-<p>Only on your Mac. See the <a href="privacy.html">Privacy Policy</a>.</p>
-<h3>How do I restore my purchase?</h3>
-<p>Open Bflow → Settings → Membership → <em>Restore Purchases</em>, signed in with the same Apple ID you bought with.</p>
-<h3>How do I cancel a subscription?</h3>
-<p>System Settings → your Apple ID → Media &amp; Purchases → Subscriptions, or the App Store app → your profile → Subscriptions.</p>
-<h3>Calendar events don't show up</h3>
-<p>Allow Bflow in System Settings → Privacy &amp; Security → Calendars (Full Access), then press <em>Connect Calendar</em> in Bflow's Calendar screen.</p>
-<h3>Bflow starts automatically / doesn't start at login</h3>
-<p>Toggle <em>Launch at macOS Login</em> in Settings, or manage it in System Settings → General → Login Items.</p>
+            <div class="sim-body">
+              <div class="sim-orb-card">
+                <div class="orb-ring-wrap" id="sim-orb-wrap">
+                  <svg width="132" height="132" viewBox="0 0 132 132" style="position:absolute; inset:0;">
+                    <circle cx="66" cy="66" r="56" fill="none" stroke="rgba(13,148,136,0.14)" stroke-width="9"/>
+                    <circle cx="66" cy="66" r="56" fill="none" stroke="#0d9488" stroke-width="9" stroke-linecap="round" stroke-dasharray="310 360" transform="rotate(-82 66 66)"/>
+                    <circle cx="66" cy="10" r="5.5" fill="#f97316"/>
+                  </svg>
+                  <div>
+                    <div class="orb-time tabular-nums" id="sim-orb-time">25:00</div>
+                    <div class="orb-sub" id="sim-orb-label">Standard Flow</div>
+                  </div>
+                </div>
+                <div class="sim-controls">
+                  <button type="button" class="btn btn-primary btn-sm" id="sim-start-btn" style="padding:7px 14px; font-size:0.78rem;">▶ Start</button>
+                  <button type="button" class="btn btn-soft btn-sm" id="sim-reset-btn" style="padding:7px 11px; font-size:0.78rem;">↺</button>
+                </div>
+              </div>
 
-<h2>Legal</h2>
-<ul>
-  <li><a href="privacy.html">Privacy Policy</a></li>
-  <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a></li>
-</ul>
+              <div class="sim-right-stack">
+                <div class="sim-panel">
+                  <div class="sim-panel-head">
+                    <span>Today’s Deep Focus (Max 3)</span>
+                    <span style="color:var(--teal);">Synced</span>
+                  </div>
+                  <label class="sim-task-item done">
+                    <input type="checkbox" checked>
+                    <span>Benchmark local Metal AI splitter</span>
+                  </label>
+                  <label class="sim-task-item">
+                    <input type="checkbox">
+                    <span>Draft Section 3 architecture notes</span>
+                  </label>
+                  <label class="sim-task-item">
+                    <input type="checkbox">
+                    <span>Review lecture PDF active-recall quiz</span>
+                  </label>
+                </div>
+
+                <div class="sim-panel">
+                  <div class="sim-panel-head">
+                    <span>💧 Hydration Tray</span>
+                    <span class="tabular-nums" id="sim-water-count" style="color:var(--teal-deep);">6/8 (1500 ml)</span>
+                  </div>
+                  <div class="water-glasses">
+                    <button type="button" class="water-cup filled" data-water-idx="0" aria-label="Glass 1"></button><button type="button" class="water-cup filled" data-water-idx="1" aria-label="Glass 2"></button><button type="button" class="water-cup filled" data-water-idx="2" aria-label="Glass 3"></button><button type="button" class="water-cup filled" data-water-idx="3" aria-label="Glass 4"></button><button type="button" class="water-cup filled" data-water-idx="4" aria-label="Glass 5"></button><button type="button" class="water-cup filled" data-water-idx="5" aria-label="Glass 6"></button><button type="button" class="water-cup " data-water-idx="6" aria-label="Glass 7"></button><button type="button" class="water-cup " data-water-idx="7" aria-label="Glass 8"></button>
+                  </div>
+                  <div style="display:flex; gap:6px; margin-top:6px;">
+                    <button type="button" class="btn btn-soft btn-sm" id="sim-add-water" style="flex:1; padding:6px 8px; font-size:0.73rem;">+1 Water (250ml)</button>
+                    <button type="button" class="btn btn-teal btn-sm" id="sim-eye-btn" style="flex:1; padding:6px 8px; font-size:0.73rem;">👁️ 20s Eye Rest</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-eye-toast" id="sim-eye-toast">
+              <span class="pill pill-dark" style="margin-bottom:10px;">20-20-20 HORIZON RESET DEMO</span>
+              <div style="font-size:2.2rem; font-weight:800; color:#5eead4;" class="tabular-nums" id="sim-eye-countdown">5s</div>
+              <p style="font-size:0.9rem; max-width:300px; margin:8px 0 12px; color:rgba(255,255,255,0.86);">
+                Look 20 feet away and blink slowly to release ciliary eye muscle tension. (Click anywhere to close)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Bio-Rhythm Science Strip -->
+  <section class="section" id="science">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill pill-green">BIO-RHYTHM SCIENCE</span>
+        <h2 class="section-title">Why Most Focus Timers Cause a 3 PM Crash</h2>
+        <p class="section-sub">
+          Your brain isn’t a cloud server—it’s living tissue. Ignoring hydration, ocular tension, and cognitive load silently erodes executive function by mid-afternoon.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-hover">
+          <span class="pill pill-teal">💧 Hydration &amp; Cognition</span>
+          <div class="stat-value">-15% Working Memory</div>
+          <p style="color:var(--text-secondary); margin:0; font-size:0.94rem;">
+            Losing just 1.5–2% of body water slows short-term memory and raises perceived task effort long before your brain triggers conscious thirst.
+          </p>
+          <div class="card-solution">Bflow Fix → 1-tap 8-glass hydration tray built into every break.</div>
+        </div>
+
+        <div class="card card-hover">
+          <span class="pill pill-green">👁️ Ocular Ergonomics</span>
+          <div class="stat-value">Ciliary Muscle Spasm</div>
+          <p style="color:var(--text-secondary); margin:0; font-size:0.94rem;">
+            Screen concentration slashes blink rate by 66% and locks your eye’s focusing muscle in continuous contraction—triggering brow tension and mental fatigue.
+          </p>
+          <div class="card-solution">Bflow Fix → Polite 20-20-20 horizon reset right when your sprint ends.</div>
+        </div>
+
+        <div class="card card-hover">
+          <span class="pill pill-orange">🧠 Prefrontal Load</span>
+          <div class="stat-value">40-Task Cortisol Spike</div>
+          <p style="color:var(--text-secondary); margin:0; font-size:0.94rem;">
+            Opening a backlog of 40 overdue items floods working memory with threat signals, causing procrastination and afternoon decision paralysis.
+          </p>
+          <div class="card-solution">Bflow Fix → 3-Bucket Focus Queue capping Today at 1–3 clear priorities.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 6-Card Bento Feature Suite -->
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill pill-teal">TACTILE MACOS STUDIO</span>
+        <h2 class="section-title">Everything You Need for Sustainable High Output</h2>
+        <p class="section-sub">
+          Crafted natively for macOS so deep work, task clarity, and physical recovery live in one calm place.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="card card-hover bento-6">
+          <div class="icon-box icon-teal">⏱️</div>
+          <h3 style="margin:0 0 8px; font-size:1.3rem;">Bio-Adaptive Pomodoro &amp; Flow Mode</h3>
+          <p style="margin:0; color:var(--text-secondary); font-size:0.95rem;">
+            Run crisp 25m or 50m sprints, let <strong>Flow Mode</strong> count smoothly past 00:00 when you’re locked in, or switch to a <strong>15m Gentle Block</strong> when your post-lunch energy dips.
+          </p>
+          <div class="chip-row">
+            <span class="mini-chip">15m Gentle</span>
+            <span class="mini-chip">25m Standard</span>
+            <span class="mini-chip">50m Deep Flow</span>
+            <span class="mini-chip">Ambient Rain / Forest / Cafe</span>
+          </div>
+          <div class="screenshot-showcase">
+            <img src="./assets/images/screen-timer.png" alt="Bflow Focus Timer and Focus Orb on macOS" loading="lazy">
+          </div>
+        </div>
+
+        <div class="card card-hover bento-6">
+          <div class="icon-box icon-green">🌿</div>
+          <h3 style="margin:0 0 8px; font-size:1.3rem;">1-Tap Body &amp; Eye Recovery Station</h3>
+          <p style="margin:0; color:var(--text-secondary); font-size:0.95rem;">
+            Turn breaks into effortless physical resets: pour +250 ml into your 8-glass hydration tracker, launch a 20-second horizon eye rest, or follow a desk shoulder stretch.
+          </p>
+          <div class="chip-row">
+            <span class="mini-chip">8 × 250ml Water Log</span>
+            <span class="mini-chip">20-20-20 Horizon Overlay</span>
+            <span class="mini-chip">Guided Desk Stretch</span>
+          </div>
+          <div class="screenshot-showcase">
+            <img src="./assets/images/screen-health.png" alt="Bflow Body and Recovery Care screen" loading="lazy">
+          </div>
+        </div>
+
+        <div class="card card-hover bento-4">
+          <div class="icon-box icon-orange">🎯</div>
+          <h3 style="margin:0 0 8px; font-size:1.18rem;">3-Bucket Energy Focus Queue</h3>
+          <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+            Replace overwhelming todo lists with <strong>Today’s Deep Focus (1–3 items)</strong>, <strong>Up Next</strong>, and <strong>Light Tasks</strong>—complete with color-coded Project Workspaces and inline micro-steps.
+          </p>
+        </div>
+
+        <div class="card card-hover bento-4">
+          <div class="icon-box icon-teal">🪟</div>
+          <h3 style="margin:0 0 8px; font-size:1.18rem;">Floating Mini-Timer &amp; Menu Bar</h3>
+          <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+            Dock a sleek Always-on-Top Mini-Timer over Xcode, Figma, or PDFs. Start sprints with <code>⌘⇧S</code> or log water &amp; eye rests straight from your macOS Menu Bar.
+          </p>
+        </div>
+
+        <div class="card card-hover bento-4">
+          <div class="icon-box icon-dark">🔒</div>
+          <h3 style="margin:0 0 8px; font-size:1.18rem;">100% Private On-Device AI</h3>
+          <p style="margin:0; color:var(--text-secondary); font-size:0.93rem;">
+            Split complex tasks into small steps, auto-plan around read-only Apple Calendar events, and query local study PDFs—processed 100% on your Mac with zero cloud uploads.
+          </p>
+        </div>
+
+        <div class="card card-hover bento-12" style="display:grid; grid-template-columns:1fr 1.15fr; gap:28px; align-items:center;">
+          <div>
+            <span class="pill pill-teal" style="margin-bottom:10px;">PERSONAL RHYTHM INSIGHTS</span>
+            <h3 style="margin:0 0 10px; font-size:1.45rem;">See Your Golden Focus Windows—Not Wall-of-Numbers Clutter</h3>
+            <p style="margin:0 0 16px; color:var(--text-secondary); font-size:0.96rem;">
+              Once you complete a few sessions, Bflow reveals your true peak cognitive hours, focus-to-recovery balance, and gentle personal takeaways. Export raw sessions as CSV anytime, or generate polished PDF summaries with Pro.
+            </p>
+            <div class="chip-row">
+              <span class="mini-chip">Golden Focus Windows</span>
+              <span class="mini-chip">Mood &amp; Energy Correlation</span>
+              <span class="mini-chip">CSV &amp; PDF Summary Export</span>
+            </div>
+          </div>
+          <div class="screenshot-showcase" style="margin-top:0;">
+            <img src="./assets/images/screen-insights.png" alt="Bflow Personal Rhythm Insights on macOS" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Tailored Workflows Interactive Tabs -->
+  <section class="section" id="workflows">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill pill-teal">BUILT FOR YOUR CRAFT</span>
+        <h2 class="section-title">Tailored to How You Work &amp; Study on Mac</h2>
+      </div>
+
+      <div class="workflow-tabs" role="tablist">
+        <button type="button" class="workflow-tab active" data-wf-tab="devs">💻 Mac Developers &amp; Designers</button>
+        <button type="button" class="workflow-tab" data-wf-tab="students">📚 Grad, Med &amp; CS Students</button>
+        <button type="button" class="workflow-tab" data-wf-tab="adhd">🌿 ADHD &amp; Burnout-Sensitive Minds</button>
+      </div>
+
+      <div class="card">
+        <div class="workflow-pane active" data-wf-pane="devs">
+          <div>
+            <span class="pill pill-teal">ZERO CONTEXT SWITCHING</span>
+            <h3 style="font-size:1.55rem; margin:12px 0 10px;">Stay in Deep Architecture Flow Without Burning Out Your Eyes</h3>
+            <p style="color:var(--text-secondary); margin:0 0 16px;">
+              Keep Bflow’s dark Floating Mini-Timer tucked beside VS Code, Xcode, or Figma. When 50:00 hits mid-commit, <strong>Flow Mode</strong> counts upward silently until you’re ready for a 20-second horizon reset and a glass of water.
+            </p>
+            <ul class="price-list" style="margin:0;">
+              <li>Global <code>⌘⇧S</code> start/pause without touching the mouse</li>
+              <li>Smart Plan fits deep coding blocks around Apple Calendar standups</li>
+              <li>100% local SQLite—proprietary client tasks never touch a server</li>
+            </ul>
+          </div>
+          <div class="screenshot-showcase" style="margin-top:0;">
+            <img src="./assets/images/screen-tasks.png" alt="Bflow Focus Queue for Developers" loading="lazy">
+          </div>
+        </div>
+
+        <div class="workflow-pane" data-wf-pane="students">
+          <div>
+            <span class="pill pill-green">HIGH-RETENTION STUDY</span>
+            <h3 style="font-size:1.55rem; margin:12px 0 10px;">6 Calm Hours of Active Recall Beats 11 Blurry Library Hours</h3>
+            <p style="color:var(--text-secondary); margin:0 0 16px;">
+              Index dense lecture PDFs and papers into Bflow’s offline Study Vault, split thesis chapters into 25-minute steps, and protect your eyesight and hydration across multi-week exam marathons.
+            </p>
+            <ul class="price-list" style="margin:0;">
+              <li>Offline PDF study Q&amp;A powered on your Mac</li>
+              <li>Built-in Rain, Forest &amp; Cafe acoustic backdrops</li>
+              <li>Separate Project Workspaces for each course or lab</li>
+            </ul>
+          </div>
+          <div class="screenshot-showcase" style="margin-top:0;">
+            <img src="./assets/images/screen-companion.png" alt="Bflow On-Device AI Study Companion" loading="lazy">
+          </div>
+        </div>
+
+        <div class="workflow-pane" data-wf-pane="adhd">
+          <div>
+            <span class="pill pill-orange">COMPASSIONATE MOMENTUM</span>
+            <h3 style="font-size:1.55rem; margin:12px 0 10px;">Melt Task Paralysis With 15-Minute Gentle Mode &amp; 3 Priorities</h3>
+            <p style="color:var(--text-secondary); margin:0 0 16px;">
+              No red overdue badges. No dead virtual trees when you have a low-battery human day. Shrink any scary task into 3 tiny steps in one click, cap Today at 1–3 items, and start with a safe 15-minute Gentle Block.
+            </p>
+            <ul class="price-list" style="margin:0;">
+              <li>1-click AI Task Splitter removes starting ambiguity</li>
+              <li>Light Tasks bucket ready for low-energy afternoons</li>
+              <li>Body check-in adapts timer pace to how you actually feel</li>
+            </ul>
+          </div>
+          <div class="screenshot-showcase" style="margin-top:0;">
+            <img src="./assets/images/screen-timer.png" alt="Bflow 15m Gentle Mode on macOS" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. From the Bio-Performance Journal (Blog Hub Preview) -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header-left">
+        <div>
+          <span class="pill pill-green">THE BIO-PERFORMANCE JOURNAL</span>
+          <h2 class="section-title" style="margin-bottom:6px;">Science &amp; Systems for Calm High Output</h2>
+          <p class="section-sub">Explore 6 research-backed categories across brain state, focus methods, eye &amp; hydration care, and private Mac workflows.</p>
+        </div>
+        <a class="btn btn-teal" href="./blog/index.html">Explore All 12 Guides →</a>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:26px;">
+        <a class="cat-filter-btn" href="./blog/index.html#cat=brain-state-science">🧠 Brain &amp; State Science</a>
+        <a class="cat-filter-btn" href="./blog/index.html#cat=deep-work-methods">⏱️ Deep Work &amp; Study Methods</a>
+        <a class="cat-filter-btn" href="./blog/index.html#cat=body-eye-ergonomics">💧 Body, Eye &amp; Hydration Care</a>
+        <a class="cat-filter-btn" href="./blog/index.html#cat=burnout-adhd-rhythm">🌿 Burnout &amp; ADHD Rhythm</a>
+        <a class="cat-filter-btn" href="./blog/index.html#cat=private-ai-mac-workflows"> Private AI &amp; Mac Workflows</a>
+        <a class="cat-filter-btn" href="./blog/index.html#cat=playbooks-challenges">⚡ Playbooks &amp; Challenges</a>
+      </div>
+
+      <div class="grid-3">
+        <article class="card card-hover article-card" data-article-card data-category="brain-state-science">
+  <a href="./blog/3pm-focus-crash-hydration-eye-strain.html" class="article-card-visual" style="background:linear-gradient(135deg, #062320 0%, #0d9488 100%); color:#ffffff;">
+    <span class="pill pill-dark" style="align-self:flex-start;">FEATURED PHYSIOLOGY STUDY</span>
+    <div style="font-size:2rem; opacity:0.92;">🧠</div>
+  </a>
+  <div class="article-card-body">
+    <div class="article-card-meta">
+      <span class="pill pill-teal">Brain &amp; State</span>
+      <span>7 min read</span>
+    </div>
+    <h3><a href="./blog/3pm-focus-crash-hydration-eye-strain.html" style="color:inherit;">Why Your Focus Crashes at 3 PM: The Physiology of Hydration, Eye Strain, and Ultradian Sprints</a></h3>
+    <p>Most knowledge workers blame afternoon brain fog on weak discipline. Neuroscience points to three reversible physical bottlenecks: mild 2% dehydration, ciliary eye muscle lockup, and unpaced ultradian depletion.</p>
+    <a class="read-more-link" href="./blog/3pm-focus-crash-hydration-eye-strain.html">Read full guide →</a>
+  </div>
+</article>
+        <article class="card card-hover article-card" data-article-card data-category="deep-work-methods">
+  <a href="./blog/25-5-vs-50-10-vs-flow-mode.html" class="article-card-visual" style="background:linear-gradient(135deg, #00685f 0%, #062320 100%); color:#ffffff;">
+    <span class="pill pill-dark" style="align-self:flex-start;">ADAPTIVE POMODORO SYSTEMS</span>
+    <div style="font-size:2rem; opacity:0.92;">⏱️</div>
+  </a>
+  <div class="article-card-body">
+    <div class="article-card-meta">
+      <span class="pill pill-teal">Deep Work Methods</span>
+      <span>6 min read</span>
+    </div>
+    <h3><a href="./blog/25-5-vs-50-10-vs-flow-mode.html" style="color:inherit;">25/5 vs. 50/10 vs. Flow Mode: Choosing the Right Pomodoro Cadence for Your Brain State</a></h3>
+    <p>A rigid 25-minute timer works wonders for task initiation—until it interrupts a complex code refactor at minute 24. Here is how to match sprint length to task complexity and energy.</p>
+    <a class="read-more-link" href="./blog/25-5-vs-50-10-vs-flow-mode.html">Read full guide →</a>
+  </div>
+</article>
+        <article class="card card-hover article-card" data-article-card data-category="burnout-adhd-rhythm">
+  <a href="./blog/3-bucket-focus-queue-todo-list-cortisol.html" class="article-card-visual" style="background:linear-gradient(135deg, #062320 0%, #ea580c 100%); color:#ffffff;">
+    <span class="pill pill-dark" style="align-self:flex-start;">ANTI-OVERWHELM ARCHITECTURE</span>
+    <div style="font-size:2rem; opacity:0.92;">🌿</div>
+  </a>
+  <div class="article-card-body">
+    <div class="article-card-meta">
+      <span class="pill pill-orange">Burnout &amp; ADHD</span>
+      <span>5 min read</span>
+    </div>
+    <h3><a href="./blog/3-bucket-focus-queue-todo-list-cortisol.html" style="color:inherit;">The 3-Bucket Focus Queue: Why Deleting Your 40-Item Todo List Lowers Cortisol and Doubles Completion</a></h3>
+    <p>Traditional task managers mingle six-month epics with 'buy batteries' in a single red-badged list of 43 overdue items. Discover the calm 3-Bucket Energy Queue.</p>
+    <a class="read-more-link" href="./blog/3-bucket-focus-queue-todo-list-cortisol.html">Read full guide →</a>
+  </div>
+</article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Transparent 4-Plan Pricing -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill pill-orange">VALUE-FIRST PRICING</span>
+        <h2 class="section-title">Start Free Forever. Upgrade When Ready.</h2>
+        <p class="section-sub">
+          Zero automatic paywalls on your first day. Core Pomodoro, Mini-Timer, Focus Queue, and Body Care stay free forever.
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card price-card">
+          <div>
+            <h3 style="margin:0; font-size:1.2rem;">Bflow Free</h3>
+            <p style="font-size:0.84rem; color:var(--text-muted); margin:4px 0 0;">Essential daily harmony</p>
+            <div class="price-amount tabular-nums">$0 <span>forever</span></div>
+            <ul class="price-list">
+              <li>15 / 25 / 50m Pomodoro &amp; Flow Mode</li>
+              <li>Floating Mini-Timer &amp; Menu Bar</li>
+              <li>8-Glass Water &amp; 20-20-20 Eye Care</li>
+              <li>Up to 2 Project Workspaces</li>
+              <li>7-Day Insights &amp; 3 AI actions/day</li>
+            </ul>
+          </div>
+          <a class="btn btn-soft" href="#download" data-download-cta>Download Free</a>
+        </div>
+
+        <div class="card price-card">
+          <div>
+            <h3 style="margin:0; font-size:1.2rem;">Pro Monthly</h3>
+            <p style="font-size:0.84rem; color:var(--text-muted); margin:4px 0 0;">Flexible month-to-month</p>
+            <div class="price-amount tabular-nums">$6.99 <span>/ month</span></div>
+            <ul class="price-list">
+              <li>Unlimited AI Task Splits &amp; Plans</li>
+              <li>Unlimited Project Workspaces</li>
+              <li>30-Day Personal Rhythm Insights</li>
+              <li>Executive PDF Report Exports</li>
+              <li>Study PDF Vault &amp; Custom Profiles</li>
+            </ul>
+          </div>
+          <a class="btn btn-soft" href="#download" data-download-cta>Start Monthly</a>
+        </div>
+
+        <div class="card price-card featured">
+          <span class="price-badge">SAVE 43% • 7-DAY FREE TRIAL</span>
+          <div>
+            <h3 style="margin:0; font-size:1.2rem;">Pro Yearly</h3>
+            <p style="font-size:0.84rem; color:var(--text-muted); margin:4px 0 0;">Billed $47.99/yr after 7-day trial</p>
+            <div class="price-amount tabular-nums">$3.99 <span>/ mo</span></div>
+            <ul class="price-list">
+              <li><strong>7-day free trial ($0 today)</strong></li>
+              <li>Everything in Pro Monthly</li>
+              <li>Unlimited On-Device AI &amp; PDF Q&amp;A</li>
+              <li>30-Day Insights &amp; PDF Reports</li>
+              <li>Cancel anytime in Apple ID</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="#download" data-download-cta>Start 7-Day Free Trial</a>
+        </div>
+
+        <div class="card price-card">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <h3 style="margin:0; font-size:1.2rem;">Pro Lifetime</h3>
+              <span class="pill pill-teal" style="font-size:0.65rem;">PAY ONCE</span>
+            </div>
+            <p style="font-size:0.84rem; color:var(--text-muted); margin:4px 0 0;">One-time purchase · Zero bills</p>
+            <div class="price-amount tabular-nums">$99.99 <span>once</span></div>
+            <ul class="price-list">
+              <li>Pay once, own Bflow Pro forever</li>
+              <li>All Pro features permanently</li>
+              <li>Zero recurring subscriptions</li>
+              <li>Full Offline Study PDF Vault</li>
+              <li>All future macOS Pro updates</li>
+            </ul>
+          </div>
+          <a class="btn btn-teal" href="#download" data-download-cta>Unlock Lifetime</a>
+        </div>
+      </div>
+
+      <p style="text-align:center; font-size:0.8rem; color:var(--text-muted); max-width:760px; margin:20px auto 0;">
+        Subscriptions are processed securely by Apple via your Apple ID and renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings. <a href="./privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- 7. Support & FAQ Accordion (#support) -->
+  <section class="section section-alt" id="support">
+    <div class="container">
+      <div class="section-header">
+        <span class="pill pill-teal">SUPPORT &amp; FAQ</span>
+        <h2 class="section-title">Common Questions &amp; Direct Support</h2>
+        <p class="section-sub">
+          Need help with macOS setup, purchases, or feature ideas? Email us directly at <a href="mailto:bflow.support@gmail.com" style="font-weight:700;">bflow.support@gmail.com</a> (we reply within 2 business days) or visit the <a href="./support.html" style="font-weight:700;">Support Center</a>.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Where is my data stored? Does Bflow require an account?</summary>
+          <p>Everything you create in Bflow—tasks, focus sessions, hydration and eye-rest logs, mood check-ins, and indexed study PDFs—stays 100% locally in a sandboxed SQLite database on your Mac. There is no account, no cloud sync server, no analytics SDK, and zero tracking (App Store Privacy label: Data Not Collected).</p>
+        </details>
+        <details class="faq-item" >
+          <summary>What is included in Bflow Free vs. Bflow Pro?</summary>
+          <p>Bflow is free forever for daily focus: 15/25/50m Pomodoro &amp; Flow Mode, Always-on-Top Floating Mini-Timer, Menu Bar controls, 3-Bucket Focus Queue (up to 2 Project Workspaces), 8-glass hydration &amp; guided 20-20-20 eye care, Calendar view, 7-day Insights, and 3 AI assistant actions per day (with zero automatic paywalls on Day 1). Bflow Pro unlocks unlimited AI actions, unlimited Project Workspaces, 30-day Insights, PDF reports, Study PDF &amp; image Q&amp;A, and custom work profiles.</p>
+        </details>
+        <details class="faq-item" >
+          <summary>How does the on-device AI Assistant work offline?</summary>
+          <p>Bflow ships with a 0 MB built-in smart offline engine so task breakdown, daily Smart Plan scheduling, and grounded coaching work immediately on first launch with zero downloads. Optionally, you can download a ~1.9 GB local language model inside the AI Companion tab for richer multi-turn conversations and local PDF study Q&amp;A—processed strictly on your Mac.</p>
+        </details>
+        <details class="faq-item" >
+          <summary>How do I connect Apple Calendar or fix missing events?</summary>
+          <p>Apple Calendar integration is optional and 100% read-only on your Mac. Allow Bflow in macOS System Settings → Privacy &amp; Security → Calendars (Full Access), then click 'Connect Calendar' on Bflow's Calendar tab.</p>
+        </details>
+        <details class="faq-item" >
+          <summary>How do I restore my purchase or manage my subscription?</summary>
+          <p>To restore on any Mac signed into the same Apple ID, open Bflow → Settings → Membership → 'Restore Purchases'. To manage or cancel an auto-renewing subscription anytime, open macOS System Settings → your Apple ID → Media &amp; Purchases → Subscriptions.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand-link" href="./index.html" style="color:#ffffff; margin-bottom:12px;">
+          <img class="brand-mark" src="./assets/images/logo.png" alt="Bflow" width="32" height="32">
+          <span>Bflow</span>
+        </a>
+        <p style="font-size:0.92rem; line-height:1.65; margin:10px 0 14px; max-width:320px;">
+          Work in harmony with your body, not against it. Calm Pomodoro focus sprints, 1-tap hydration &amp; 20-20-20 eye resets, and a 100% private on-device assistant for macOS.
+        </p>
+        <p style="font-size:0.84rem; margin:0; color:#5eead4; font-weight:700;">
+          🔒 Data Not Collected · 100% Local on Your Mac
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="./index.html#features">Bio-Adaptive Timer</a></li>
+          <li><a href="./index.html#science">Why 3 PM Crashes Happen</a></li>
+          <li><a href="./index.html#workflows">Mac Workflows</a></li>
+          <li><a href="./index.html#pricing">Free vs. Pro Plans</a></li>
+          <li><a href="#download" data-download-cta>Download for macOS</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bio-Performance Blog</h4>
+        <ul>
+          <li><a href="./blog/index.html">All Research &amp; Guides</a></li>
+          <li><a href="./blog/index.html#cat=brain-state-science">Brain &amp; State</a></li>
+          <li><a href="./blog/index.html#cat=deep-work-methods">Deep Work Methods</a></li>
+          <li><a href="./blog/index.html#cat=body-eye-ergonomics">Body &amp; Eye Care</a></li>
+          <li><a href="./blog/index.html#cat=burnout-adhd-rhythm">Burnout &amp; ADHD</a></li>
+          <li><a href="./blog/index.html#cat=private-ai-mac-workflows">Private AI &amp; Mac</a></li>
+          <li><a href="./blog/index.html#cat=playbooks-challenges">Playbooks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Community &amp; Legal (@getbflow)</h4>
+        <ul>
+          <li><a href="https://youtube.com/@getbflow" target="_blank" rel="noopener">YouTube (@getbflow)</a></li>
+          <li><a href="https://instagram.com/getbflow" target="_blank" rel="noopener">Instagram (@getbflow)</a></li>
+          <li><a href="https://tiktok.com/@getbflow" target="_blank" rel="noopener">TikTok (@getbflow)</a></li>
+          <li><a href="https://facebook.com/getbflow" target="_blank" rel="noopener">Facebook (@getbflow)</a></li>
+          <li><a href="./support.html">Support (bflow.support@gmail.com)</a></li>
+          <li><a href="./privacy.html">Privacy Policy</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Bflow. Built natively for macOS (Apple Silicon &amp; Intel).</span>
+      <span>Contact: <a href="mailto:bflow.support@gmail.com" style="color:#5eead4;">bflow.support@gmail.com</a> · Follow <strong>@getbflow</strong></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Smart Mac Download Modal -->
+<div class="modal-backdrop" id="bflow-download-modal" role="dialog" aria-modal="true" aria-labelledby="dl-modal-title">
+  <div class="modal-card">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+      <span class="pill pill-teal"> BFLOW FOR MACOS 13.0+</span>
+      <button type="button" data-close-modal style="background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-muted);" aria-label="Close">✕</button>
+    </div>
+    <h3 id="dl-modal-title" style="font-size:1.5rem; margin:0 0 10px; letter-spacing:-0.02em;">Get Bflow Free on Your Mac</h3>
+    <p style="color:var(--text-secondary); font-size:0.95rem; margin:0 0 18px;">
+      Bflow v3.5 (Universal for Apple Silicon &amp; Intel) is finalizing Mac App Store release. Core Pomodoro timer, Floating Mini-Timer, 3-Bucket Focus Queue, and 1-Tap Body &amp; Eye Care are <strong>free forever</strong> with zero account required.
+    </p>
+    <div style="background:var(--bg-canvas); border:1px solid var(--border-subtle); border-radius:14px; padding:14px 16px; margin-bottom:20px; font-size:0.88rem;">
+      <strong>Want instant TestFlight / Launch notification?</strong><br>
+      Send a quick note to <a href="mailto:bflow.support@gmail.com?subject=Bflow%20macOS%20Launch%20Access" style="font-weight:700;">bflow.support@gmail.com</a> or follow <strong>@getbflow</strong> on YouTube, Instagram &amp; TikTok.
+    </div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <a class="btn btn-primary" style="flex:1;" href="mailto:bflow.support@gmail.com?subject=Notify%20me%20when%20Bflow%20launches%20on%20Mac%20App%20Store">✉️ Get Launch Link via Email</a>
+      <button type="button" class="btn btn-soft" data-close-modal>Continue Exploring</button>
+    </div>
+  </div>
+</div>
+
+<script src="./assets/app.js"></script>
 </body>
 </html>

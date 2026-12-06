@@ -1,66 +1,205 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bflow — Privacy Policy</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Bflow for macOS (Data Not Collected)</title>
+  <meta name="description" content="Bflow does not collect your data. Everything you create in Bflow stays locally on your Mac—no account, no analytics, no advertising, and no tracking.">
+  <link rel="canonical" href="https://bflowapp.github.io/bflow/privacy.html">
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/images/logo.png">
+  <link rel="alternate" type="application/rss+xml" title="Bflow Bio-Performance Journal" href="https://bflowapp.github.io/bflow/rss.xml">
+
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bflow">
+  <meta property="og:title" content="Privacy Policy — Bflow for macOS (Data Not Collected)">
+  <meta property="og:description" content="Bflow does not collect your data. Everything you create in Bflow stays locally on your Mac—no account, no analytics, no advertising, and no tracking.">
+  <meta property="og:url" content="https://bflowapp.github.io/bflow/privacy.html">
+  <meta property="og:image" content="https://bflowapp.github.io/bflow/assets/images/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy — Bflow for macOS (Data Not Collected)">
+  <meta name="twitter:description" content="Bflow does not collect your data. Everything you create in Bflow stays locally on your Mac—no account, no analytics, no advertising, and no tracking.">
+  <meta name="twitter:image" content="https://bflowapp.github.io/bflow/assets/images/og-cover.png">
+
+  <!-- Typography & Stitch Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  
 </head>
 <body>
-<main>
-<p class="back"><a href="index.html">← Bflow Support</a></p>
-<h1>Privacy Policy</h1>
-<p class="meta">Effective date: December 3, 2026 · Applies to Bflow for macOS</p>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-link" href="./index.html">
+      <img class="brand-mark" src="./assets/images/logo.png" alt="Bflow logo" width="34" height="34">
+      <span>Bflow</span>
+    </a>
 
-<p class="lead">Short version: <strong>Bflow does not collect your data.</strong> Everything you create in Bflow stays on your Mac. There is no account, no analytics, no advertising and no tracking.</p>
+    <nav class="nav-links" data-nav-links aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#science">Body Science</a>
+      <a href="#workflows">Workflows</a>
+      <a href="#pricing">Pricing</a>
+      <a href="./blog/index.html" class="">Blog</a>
+      <a href="#support" class="">Support</a>
+    </nav>
 
-<h2>1. Data stored on your Mac</h2>
-<p>Bflow stores the following only in its sandboxed container on your Mac (a local SQLite database and app preferences):</p>
-<ul>
-  <li>Tasks, steps, notes, projects and attachments you add</li>
-  <li>Focus sessions, breaks, daily goals and streaks</li>
-  <li>Water, eye-rest, stretch and energy/mood check-ins you log</li>
-  <li>Conversations with Bflow Assistant and study documents you index</li>
-  <li>Settings such as your display name, work profiles and theme</li>
-</ul>
-<p>The developer never receives or has access to this data. It is not synced to any server.</p>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm" href="#download" data-download-cta> Download for Mac</a>
+      <button class="mobile-menu-btn" type="button" data-mobile-toggle aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
 
-<h2>2. Bflow Assistant (on-device AI)</h2>
-<p>Bflow Assistant runs entirely on your Mac. Your prompts, tasks, documents and images are processed locally and are never sent to the developer or to any AI provider. The optional model file is downloaded once, when you choose to, from Hugging Face (huggingface.co). As with any download, Hugging Face can see your IP address for that request; Bflow sends no other information with it.</p>
+<main class="legal-main">
+  <div class="legal-card">
+    <span class="pill pill-teal">🔒 APP STORE PRIVACY: DATA NOT COLLECTED</span>
+    <h1>Privacy Policy</h1>
+    <p style="color:var(--text-muted); font-size:0.92rem; margin:0 0 20px;">
+      Effective date: December 3, 2026 · Applies to Bflow for macOS
+    </p>
 
-<h2>3. Apple Calendar (optional)</h2>
-<p>If you connect Apple Calendar, Bflow reads your events (read-only) through macOS to show them next to your focus blocks and to plan around your meetings. Events are read on demand on your Mac; Bflow does not modify them and does not send them anywhere. You can revoke access at any time in System Settings → Privacy &amp; Security → Calendars.</p>
+    <div class="tldr-card" style="margin-top:0;">
+      <p style="margin:0; font-size:1.04rem;">
+        Short version: <strong>Bflow does not collect your data.</strong> Everything you create in Bflow stays on your Mac. There is no account, no analytics, no advertising and no tracking.
+      </p>
+    </div>
 
-<h2>4. Notifications</h2>
-<p>Reminders and session alerts are local macOS notifications scheduled on your Mac. No push service is used.</p>
+    <h2>1. Data stored on your Mac</h2>
+    <p>Bflow stores the following only in its sandboxed container on your Mac (a local SQLite database and app preferences):</p>
+    <ul>
+      <li>Tasks, steps, notes, projects and attachments you add</li>
+      <li>Focus sessions, breaks, daily goals and streaks</li>
+      <li>Water, eye-rest, stretch and energy/mood check-ins you log</li>
+      <li>Conversations with Bflow Assistant and study documents you index</li>
+      <li>Settings such as your display name, work profiles and theme</li>
+    </ul>
+    <p>The developer never receives or has access to this data. It is not synced to any server.</p>
 
-<h2>5. Purchases</h2>
-<p>Subscriptions and the lifetime purchase are processed by Apple through the App Store. The developer does not receive your name, email or payment details. Bflow only checks with the App Store whether a purchase is active. Apple's handling of this data is described in <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+    <h2>2. Bflow Assistant (on-device AI)</h2>
+    <p>Bflow Assistant runs entirely on your Mac. Your prompts, tasks, documents and images are processed locally and are never sent to the developer or to any AI provider. The optional model file is downloaded once, when you choose to, from Hugging Face (huggingface.co). As with any download, Hugging Face can see your IP address for that request; Bflow sends no other information with it.</p>
 
-<h2>6. Exports</h2>
-<p>CSV and PDF exports are created on your Mac and saved only where you choose. What you do with exported files is up to you.</p>
+    <h2>3. Apple Calendar (optional)</h2>
+    <p>If you connect Apple Calendar, Bflow reads your events (read-only) through macOS to show them next to your focus blocks and to plan around your meetings. Events are read on demand on your Mac; Bflow does not modify them and does not send them anywhere. You can revoke access at any time in System Settings → Privacy &amp; Security → Calendars.</p>
 
-<h2>7. What Bflow does not do</h2>
-<ul>
-  <li>No account or sign-in</li>
-  <li>No analytics, crash-reporting or advertising SDKs</li>
-  <li>No tracking across apps or websites, and no data sale or sharing</li>
-</ul>
+    <h2>4. Notifications</h2>
+    <p>Reminders and session alerts are local macOS notifications scheduled on your Mac. No push service is used.</p>
 
-<h2>8. Deleting your data</h2>
-<p>Because all data is local, you control it. Delete individual items inside Bflow, or remove everything by deleting the app and the folder <code>~/Library/Containers/com.flp.bflow</code>.</p>
+    <h2>5. Purchases</h2>
+    <p>Subscriptions and the lifetime purchase are processed by Apple through the App Store. The developer does not receive your name, email or payment details. Bflow only checks with the App Store whether a purchase is active. Apple's handling of this data is described in <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
 
-<h2>9. Children</h2>
-<p>Bflow is a general productivity app and is not directed to children under 13. It collects no personal information from anyone.</p>
+    <h2>6. Exports</h2>
+    <p>CSV and PDF exports are created on your Mac and saved only where you choose. What you do with exported files is up to you.</p>
 
-<h2>10. Your rights (GDPR / CCPA)</h2>
-<p>Since the developer does not collect or process your personal data, there is no personal data held by us to access, correct, export or delete. If you have questions, contact us below.</p>
+    <h2>7. What Bflow does not do</h2>
+    <ul>
+      <li>No account or sign-in</li>
+      <li>No analytics, crash-reporting or advertising SDKs</li>
+      <li>No tracking across apps or websites, and no data sale or sharing</li>
+    </ul>
 
-<h2>11. Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+    <h2>8. Deleting your data</h2>
+    <p>Because all data is local, you control it. Delete individual items inside Bflow, or remove everything by deleting the app and the folder <code>~/Library/Containers/com.flp.bflow</code>.</p>
 
-<h2>12. Contact</h2>
-<p>Email: <a href="mailto:bflow.support@gmail.com">bflow.support@gmail.com</a></p>
+    <h2>9. Children</h2>
+    <p>Bflow is a general productivity app and is not directed to children under 13. It collects no personal information from anyone.</p>
+
+    <h2>10. Your rights (GDPR / CCPA)</h2>
+    <p>Since the developer does not collect or process your personal data, there is no personal data held by us to access, correct, export or delete. If you have questions, contact us below.</p>
+
+    <h2>11. Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+    <h2>12. Contact</h2>
+    <p>Email: <a href="mailto:bflow.support@gmail.com" style="font-weight:700;">bflow.support@gmail.com</a></p>
+  </div>
 </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand-link" href="./index.html" style="color:#ffffff; margin-bottom:12px;">
+          <img class="brand-mark" src="./assets/images/logo.png" alt="Bflow" width="32" height="32">
+          <span>Bflow</span>
+        </a>
+        <p style="font-size:0.92rem; line-height:1.65; margin:10px 0 14px; max-width:320px;">
+          Work in harmony with your body, not against it. Calm Pomodoro focus sprints, 1-tap hydration &amp; 20-20-20 eye resets, and a 100% private on-device assistant for macOS.
+        </p>
+        <p style="font-size:0.84rem; margin:0; color:#5eead4; font-weight:700;">
+          🔒 Data Not Collected · 100% Local on Your Mac
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="./index.html#features">Bio-Adaptive Timer</a></li>
+          <li><a href="./index.html#science">Why 3 PM Crashes Happen</a></li>
+          <li><a href="./index.html#workflows">Mac Workflows</a></li>
+          <li><a href="./index.html#pricing">Free vs. Pro Plans</a></li>
+          <li><a href="#download" data-download-cta>Download for macOS</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bio-Performance Blog</h4>
+        <ul>
+          <li><a href="./blog/index.html">All Research &amp; Guides</a></li>
+          <li><a href="./blog/index.html#cat=brain-state-science">Brain &amp; State</a></li>
+          <li><a href="./blog/index.html#cat=deep-work-methods">Deep Work Methods</a></li>
+          <li><a href="./blog/index.html#cat=body-eye-ergonomics">Body &amp; Eye Care</a></li>
+          <li><a href="./blog/index.html#cat=burnout-adhd-rhythm">Burnout &amp; ADHD</a></li>
+          <li><a href="./blog/index.html#cat=private-ai-mac-workflows">Private AI &amp; Mac</a></li>
+          <li><a href="./blog/index.html#cat=playbooks-challenges">Playbooks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Community &amp; Legal (@getbflow)</h4>
+        <ul>
+          <li><a href="https://youtube.com/@getbflow" target="_blank" rel="noopener">YouTube (@getbflow)</a></li>
+          <li><a href="https://instagram.com/getbflow" target="_blank" rel="noopener">Instagram (@getbflow)</a></li>
+          <li><a href="https://tiktok.com/@getbflow" target="_blank" rel="noopener">TikTok (@getbflow)</a></li>
+          <li><a href="https://facebook.com/getbflow" target="_blank" rel="noopener">Facebook (@getbflow)</a></li>
+          <li><a href="./support.html">Support (bflow.support@gmail.com)</a></li>
+          <li><a href="./privacy.html">Privacy Policy</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Bflow. Built natively for macOS (Apple Silicon &amp; Intel).</span>
+      <span>Contact: <a href="mailto:bflow.support@gmail.com" style="color:#5eead4;">bflow.support@gmail.com</a> · Follow <strong>@getbflow</strong></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Smart Mac Download Modal -->
+<div class="modal-backdrop" id="bflow-download-modal" role="dialog" aria-modal="true" aria-labelledby="dl-modal-title">
+  <div class="modal-card">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+      <span class="pill pill-teal"> BFLOW FOR MACOS 13.0+</span>
+      <button type="button" data-close-modal style="background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-muted);" aria-label="Close">✕</button>
+    </div>
+    <h3 id="dl-modal-title" style="font-size:1.5rem; margin:0 0 10px; letter-spacing:-0.02em;">Get Bflow Free on Your Mac</h3>
+    <p style="color:var(--text-secondary); font-size:0.95rem; margin:0 0 18px;">
+      Bflow v3.5 (Universal for Apple Silicon &amp; Intel) is finalizing Mac App Store release. Core Pomodoro timer, Floating Mini-Timer, 3-Bucket Focus Queue, and 1-Tap Body &amp; Eye Care are <strong>free forever</strong> with zero account required.
+    </p>
+    <div style="background:var(--bg-canvas); border:1px solid var(--border-subtle); border-radius:14px; padding:14px 16px; margin-bottom:20px; font-size:0.88rem;">
+      <strong>Want instant TestFlight / Launch notification?</strong><br>
+      Send a quick note to <a href="mailto:bflow.support@gmail.com?subject=Bflow%20macOS%20Launch%20Access" style="font-weight:700;">bflow.support@gmail.com</a> or follow <strong>@getbflow</strong> on YouTube, Instagram &amp; TikTok.
+    </div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <a class="btn btn-primary" style="flex:1;" href="mailto:bflow.support@gmail.com?subject=Notify%20me%20when%20Bflow%20launches%20on%20Mac%20App%20Store">✉️ Get Launch Link via Email</a>
+      <button type="button" class="btn btn-soft" data-close-modal>Continue Exploring</button>
+    </div>
+  </div>
+</div>
+
+<script src="./assets/app.js"></script>
 </body>
 </html>
